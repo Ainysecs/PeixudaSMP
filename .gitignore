@@ -1,5 +1,5 @@
 # ==========================================
-# SISTEMA OPERACIONAL (Linux Mint / Outros)
+# SISTEMA OPERACIONAL (Linux / Outros)
 # ==========================================
 .DS_Store
 Thumbs.db
@@ -10,7 +10,7 @@ desktop.ini
 *.swp
 
 # ==========================================
-# FERRAMENTAS DE DESENVOLVIMENTO / EDITORES
+# FERRAMENTAS DE DESENVOLVIMENTO
 # ==========================================
 .vscode/
 .idea/
@@ -18,7 +18,7 @@ desktop.ini
 *.log
 
 # ==========================================
-# PROJETOS DE ÁUDIO (Caso você use)
+# PROJETOS DE ÁUDIO (caso alguém desenvolva áudios)
 # ==========================================
 # FL Studio
 *.flp
