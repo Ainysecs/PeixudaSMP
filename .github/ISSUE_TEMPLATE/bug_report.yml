@@ -1,0 +1,35 @@
+name: "🐛 Relatório de Bug"
+description: "Relate um erro em um asset (textura, som, datapack, etc)."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar! Preencha os campos abaixo para nos ajudar a corrigir o problema.
+  - type: input
+    id: asset-afetado
+    attributes:
+      label: "Asset Afetado"
+      placeholder: "Ex: datapack_custom_crafts.zip ou bloco_pingando.ogg"
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "O que aconteceu?"
+      description: "Descreva o comportamento inesperado."
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: "Passos para reproduzir"
+      placeholder: "1. Entre no servidor\n2. Use o comando /craft\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: "O que era esperado?"
+      description: "Qual deveria ser o comportamento correto?"
