@@ -1,3 +1,4 @@
+<a id="top"></a>
 # 🎵 ServerOST - Catálogo de Áudio
 
 [![Voltar ao README Principal](https://img.shields.io/badge/⬅️_Voltar_ao_README_Principal-333333?style=for-the-badge)](/README.md)
@@ -43,3 +44,5 @@ Se você for um membro da administração e quer adicionar uma música nova:
 ## ⚖️ Direitos Autorais
 
 Não reivindicamos a autoria de faixas de terceiros. Portanto, elas podem ser removidas a qualquer momento deste projeto.
+
+[![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
