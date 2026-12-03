@@ -1,0 +1,45 @@
+# ==========================================
+# SISTEMA OPERACIONAL (Linux Mint / Outros)
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.directory
+.Trash-*
+*.swp
+
+# ==========================================
+# FERRAMENTAS DE DESENVOLVIMENTO / EDITORES
+# ==========================================
+.vscode/
+.idea/
+*.code-workspace
+*.log
+
+# ==========================================
+# PROJETOS DE ÁUDIO (Caso você use)
+# ==========================================
+# FL Studio
+*.flp
+# Ableton
+*.als
+# Reaper
+*.rpp
+# Pro Tools
+*.ptx
+# Logic Pro (Mac)
+*.logicx
+# Arquivos temporários de áudio/renderização
+*.tmp
+*.bak
+*.temp
+
+# ==========================================
+# MINECRAFT / SERVIDOR
+# ==========================================
+# Logs de erro do servidor
+logs/
+*.log.gz
+# Arquivo de trava do mundo
+session.lock
