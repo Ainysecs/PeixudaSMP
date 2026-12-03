@@ -36,12 +36,13 @@ Para evitar confusões na hora de subir arquivos, use estas regras como base:
 
 ---
 
-## 🎵 Sobre a pasta `ServerOST`
+## 🎵 Trilhas Sonoras e Áudio (`ServerOST`)
 
-Esta pasta armazena os arquivos de áudio **brutos** (os arquivos originais antes de serem compilados).
+A pasta `ServerOST` armazena os arquivos de áudio brutos (`.ogg` ou `.mp3`) utilizados no servidor, como músicas de fundo, efeitos sonoros e jingles.
 
-*   **Formato dos arquivos:** `.ogg` (altamente recomendado para Minecraft, pois é o formato nativo e mais leve) ou `.mp3`.
-*   **Como usar:** Estes arquivos não vão direto para o servidor. Eles devem ser baixados daqui e inseridos dentro da estrutura de pastas de um **Resource Pack** para que o jogo possa reproduzi-los.
+Como o acervo é grande, **todos os detalhes (lista de músicas, contextos e instruções de instalação) ficam no catálogo interno da pasta.**
+
+👉 **[Clique aqui para acessar o Catálogo de Áudio (`ServerOST`)](./ServerOST/README.md)**
 
 ---
 
