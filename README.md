@@ -1,6 +1,6 @@
 <a id="top"></a>
 # 🐠 PeixudaSMP+
-[![Crie uma Issue!](https://img.shields.io/badge/GitHub-Solicitar_Acesso-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ainysecs/PeixudaSMP/issues)
+[![Crie uma Issue!](https://img.shields.io/badge/GitHub-Crie_Uma_Issue-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ainysecs/PeixudaSMP/issues)
 
 Bem-vindo(a) ao repositório de assets e arquivos do **PeixudaSMP+**! 
 
