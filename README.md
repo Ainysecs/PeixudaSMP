@@ -61,7 +61,7 @@ git clone https://github.com/Ainysecs/PeixudaSMP.git
 
 ## 💬 Comunidade e Suporte
 
-Precisa de ajuda com os arquivos, quer sugerir algo ou tirar dúvidas? Fale diretamente com um dos colaboradores do projeto ou solicite o acesso ao servidor no Discord!
+Precisa de ajuda com os arquivos, quer sugerir algo ou tirar dúvidas? Fale diretamente com um dos colaboradores do projeto ou solicite o acesso ao servidor no Discord por meio de um Issue!
 
 ---
 
