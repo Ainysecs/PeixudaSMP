@@ -1,7 +1,7 @@
 ---
 name: Solicitação de Acesso
 about: Pedidos para entrar no servidor no Discord
-title: Solicitação de Acesso - [Seu Nickname Aqui]
+title: Solicitação de Acesso ao Discord - [Seu Nickname Aqui]
 labels: enhancement
 assignees: ''
 
