@@ -1,0 +1,48 @@
+name: "Solicitação de Acesso"
+description: "Pedidos para entrar no servidor no Discord."
+title: "[Acesso]: "
+labels: ["enhancement"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pelo interesse em entrar no **PeixudaSMP+**! 
+        Preencha os dados abaixo para que a nossa equipe possa analisar o seu perfil.
+
+  - type: input
+    id: nick-minecraft
+    attributes:
+      label: "Nick no Minecraft"
+      description: "Digite o seu nick exato dentro do jogo."
+      placeholder: "Ex: Ainysecs"
+    validations:
+      required: true
+
+  - type: input
+    id: usuario-discord
+    attributes:
+      label: "Usuário do Discord"
+      description: "Para onde enviaremos o convite caso aprovado."
+      placeholder: "Ex: @ainysecs"
+    validations:
+      required: true
+
+  - type: textarea
+    id: como-conheceu
+    attributes:
+      label: "Como conheceu o servidor?"
+      description: "Opcional, mas ajuda a equipe a entender a origem do acesso."
+      placeholder: "Ex: Vi no TikTok, um amigo me indicou, achei no GitHub..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: termos
+    attributes:
+      label: "Termos e Condições"
+      options:
+        - label: "Li e concordo com as regras do servidor."
+          required: true
+        - label: "Estou ciente de que meu acesso será analisado pela equipe antes de ser liberado."
+          required: true
