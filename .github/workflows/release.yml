@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Digite a versão da release (ex: v1.0)'
+        description: 'Formato: vX.X-mcX.X (exemplo: v1.0-mc26.3)'
         required: true
         type: string
 
