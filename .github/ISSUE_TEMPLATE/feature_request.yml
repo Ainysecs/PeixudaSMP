@@ -1,0 +1,28 @@
+name: "💡 Sugestão de Recurso"
+description: "Sugira uma nova música, textura, mecânica ou melhoria."
+title: "[Sugestão]: "
+labels: ["enhancement", "sugestão"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sua ideia é muito bem-vinda! Descreva-a abaixo.
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "Descrição da Ideia"
+      description: "O que você gostaria de adicionar ou mudar?"
+    validations:
+      required: true
+  - type: textarea
+    id: motivacao
+    attributes:
+      label: "Motivação / Caso de Uso"
+      description: "Por que isso seria útil? Como isso melhora o servidor?"
+    validations:
+      required: true
+  - type: textarea
+    id: implementacao
+    attributes:
+      label: "Sugestão de Implementação (Opcional)"
+      description: "Tem alguma ideia de como isso poderia ser feito?"
