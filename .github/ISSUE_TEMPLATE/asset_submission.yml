@@ -1,0 +1,44 @@
+name: "📦 Envio de Asset (Admin)"
+description: "Use este template para enviar um novo arquivo para o repositório."
+title: "[Asset]: "
+labels: ["novo-asset", "staff"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Apenas para membros da equipe.** Anexe o arquivo ou link para download abaixo.
+  - type: input
+    id: nome-asset
+    attributes:
+      label: "Nome do Asset"
+      placeholder: "Ex: cama_rebaixada.ogg"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Tipo de Asset"
+      options:
+        - "🎵 Música/Áudio"
+        - "🎨 Textura/Modelo"
+        - "🧩 Datapack"
+        - "📝 Documentação"
+        - "🔌 Plugin"
+        - "⚙️ Configurações"
+        - "🗺️ Mapas/Esquemas"
+        - "🤖 Scripts/Bots"
+        - "🎨 Branding/Mídia"
+    validations:
+      required: true
+  - type: textarea
+    id: link
+    attributes:
+      label: "Link para Download"
+      description: "Cole o link do Google Drive, Dropbox, etc."
+    validations:
+      required: true
+  - type: input
+    id: autor
+    attributes:
+      label: "Autor / Créditos"
+      description: "Quem criou este asset?"
