@@ -1,5 +1,5 @@
 # ==========================================
-# SISTEMA OPERACIONAL (Linux / Outros)
+# SISTEMA OPERACIONAL
 # ==========================================
 .DS_Store
 Thumbs.db
@@ -18,7 +18,7 @@ desktop.ini
 *.log
 
 # ==========================================
-# PROJETOS DE ÁUDIO (caso alguém desenvolva áudios)
+# PROJETOS DE ÁUDIO (cadê os músicoskk)
 # ==========================================
 # FL Studio
 *.flp
@@ -30,7 +30,6 @@ desktop.ini
 *.ptx
 # Logic Pro (Mac)
 *.logicx
-# Arquivos temporários de áudio/renderização
 *.tmp
 *.bak
 *.temp
@@ -38,12 +37,10 @@ desktop.ini
 # ==========================================
 # MINECRAFT / SERVIDOR
 # ==========================================
-# Logs de erro do servidor
+# Logs de erro
 logs/
 *.log.gz
-# Arquivo de trava do mundo
 session.lock
-# Executáveis pesados de plugins (evita subir .jar por engano na pasta Plugins)
 *.jar
 # Cache gerado pelo servidor/Paper
 cache/
