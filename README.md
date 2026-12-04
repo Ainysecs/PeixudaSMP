@@ -15,21 +15,21 @@ Aqui você encontra os arquivos organizados por categorias para facilitar a busc
 | Diretório | O que é? | Exemplos de Conteúdo | Status |
 | :--- | :--- | :--- | :---: |
 | `ServerOST` | Áudios brutos (.ogg/.mp3) | Músicas de fundo, jingles de boss, sons ambientes. | `🟢 Ativo` |
-| `Datapack` | Lógica e mecânica (Server-side) | Receitas customizadas, loot tables, funções avançadas. | `🟡 Planejado` |
-| `Resource Pack` | Visual e Áudio (Client-side) | Texturas, modelos 3D, fontes, UI (isso PODE incluir os sons do `ServerOST`). | `🔴 Vazio` |
+| `DataPack` | Lógica e mecânica (Server-side) | Receitas customizadas, loot tables, funções avançadas. | `🟡 Planejado` |
+| `ResourcePack` | Visual e Áudio (Client-side) | Texturas, modelos 3D, fontes, UI (isso PODE incluir itens do `ServerOST`). | `🔴 Vazio` |
 
 ---
 
-## 🧠 Guia Rápido: Datapack vs Resource Pack
+## 🧠 Guia Rápido: DataPack vs ResourcePack
 
 Para evitar confusões na hora de subir arquivos, use estas regras como base:
 
-### ⚙️ Datapack
+### ⚙️ DataPack
 *   **Onde roda:** Fica no **Servidor** (pasta `datapacks` do mundo).
 *   **O que faz:** Altera as regras do jogo, mecânicas, cria novas receitas, comandos customizados e gerencia estruturas.
 *   **O jogador precisa baixar?** Não. É automático para quem entra no servidor.
 
-### 🎨 Resource Pack
+### 🎨 ResourcePack
 *   **Onde roda:** Fica no **Cliente** (pasta `resourcepacks` do jogador) ou é forçado pelo servidor.
 *   **O que faz:** Altera texturas de blocos, itens, modelos, fontes e **sons**.
 *   **O jogador precisa baixar?** Sim (geralmente). Se for forçado pelo servidor, o launcher baixa automaticamente ao entrar.
