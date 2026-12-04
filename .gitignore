@@ -43,3 +43,7 @@ logs/
 *.log.gz
 # Arquivo de trava do mundo
 session.lock
+# Executáveis pesados de plugins (evita subir .jar por engano na pasta Plugins)
+*.jar
+# Cache gerado pelo servidor/Paper
+cache/
