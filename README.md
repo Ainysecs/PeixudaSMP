@@ -14,9 +14,10 @@ Aqui você encontra os arquivos organizados por categorias para facilitar a busc
 
 | Diretório | O que é? | Exemplos de Conteúdo | Status |
 | :--- | :--- | :--- | :---: |
-| `ServerOST` | Áudios brutos (.ogg/.mp3) | Músicas de fundo, jingles de boss, sons ambientes. | `🟢 Ativo` |
-| `DataPack` | Lógica e mecânica (Server-side) | Receitas customizadas, loot tables, funções avançadas. | `🟡 Planejado` |
-| `ResourcePack` | Visual e Áudio (Client-side) | Texturas, modelos 3D, fontes, UI (isso PODE incluir itens do `ServerOST`). | `🔴 Vazio` |
+| **[`ServerOST`](./ServerOST)** | Áudios brutos (.ogg/.mp3) | Músicas de fundo, jingles de boss, sons ambientes. | `🟢 Ativo` |
+| **[`Plugins`](./Plugins)** | Lista de plugins e links oficiais | Plugins diversos. | `🟢 Ativo` |
+| **[`DataPack`](./DataPack)** | Lógica e mecânica (Server-side) | Receitas customizadas, loot tables, funções avançadas. | `🟡 Planejado` |
+| **[`ResourcePack`](./ResourcePack)** | Visual e Áudio (Client-side) | Texturas, modelos 3D, fontes, UI (isso PODE incluir itens do `ServerOST`). | `🔴 Vazio` |
 
 ---
 
@@ -36,13 +37,14 @@ Para evitar confusões na hora de subir arquivos, use estas regras como base:
 
 ---
 
-## 🎵 Trilhas Sonoras e Áudio (`ServerOST`)
+## 📂 Catálogos e Recursos Internos
 
-A pasta `ServerOST` armazena os arquivos de áudio brutos (`.ogg` ou `.mp3`) utilizados no servidor, como músicas de fundo, efeitos sonoros e jingles.
+Como o acervo do servidor é dividido por categorias e cresce constantemente, **todos os detalhes (listas completas, contextos e instruções específicas)** ficam nos catálogos internos de cada pasta:
 
-Como o acervo é grande, **todos os detalhes (lista de músicas, contextos e instruções de instalação) ficam no catálogo interno da pasta.**
+* 👉 **[Clique aqui para acessar o Catálogo de Áudio (`ServerOST`)](./ServerOST/README.md)** — Músicas de fundo, efeitos sonoros, jingles, etc.
+* 👉 **[Clique aqui para acessar o Catálogo de Plugins (`Plugins`)](./Plugins/README.md)** — Lista de plugins ativos no servidor, funções e links oficiais.
 
-👉 **[Clique aqui para acessar o Catálogo de Áudio (`ServerOST`)](./ServerOST/README.md)**
+*(Novos catálogos de `DataPack`, `ResourcePack` (e outros) serão adicionados aqui conforme forem ativados).*
 
 ---
 
@@ -70,7 +72,6 @@ Precisa de ajuda com os arquivos, quer sugerir algo ou tirar dúvidas? Fale dire
 
 Caso seja viável, poderá ser adicionado algumas destas pastas:
 
-* **Plugins** - Arquivos .yml, .json (etc) de configuração de plugins.
 * **Mapas** - Backups de construções ou o mundo em si.
 * **Documento** - Guias de lore/desafios, regras do servidor e manuais.
 
