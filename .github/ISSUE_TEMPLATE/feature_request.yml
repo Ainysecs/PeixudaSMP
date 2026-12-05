@@ -6,23 +6,45 @@ body:
   - type: markdown
     attributes:
       value: |
-        Sua ideia é muito bem-vinda! Descreva-a abaixo.
+        Sua ideia é muito bem-vinda! Antes de enviar, dê uma olhada rápida para ver se alguém já não sugeriu algo parecido. Depois, preencha os detalhes abaixo.
+
+  - type: dropdown
+    id: categoria_sugestao
+    attributes:
+      label: "Qual área do servidor essa sugestão afeta?"
+      options:
+        - "🎵 Áudio / Trilha Sonora"
+        - "🎨 Textura / Visual"
+        - "⚙️ Mecânica / Datapack"
+        - "🌍 Construção / Lore"
+        - "🔌 Plugin / Comandos"
+        - "💡 Outro / Geral"
+    validations:
+      required: true
+
   - type: textarea
     id: descricao
     attributes:
       label: "Descrição da Ideia"
       description: "O que você gostaria de adicionar ou mudar?"
+      placeholder: "Ex.: Gostaria que a música do Nether fosse trocada por algo mais sombrio, ou adicionar um comando de teleporte rápido."
     validations:
       required: true
+
   - type: textarea
     id: motivacao
     attributes:
       label: "Motivação / Caso de Uso"
       description: "Por que isso seria útil? Como isso melhora o servidor?"
+      placeholder: "Ex.: Isso deixaria a exploração no Nether mais imersiva para os jogadores que gostam de explorar sozinhos."
     validations:
       required: true
+
   - type: textarea
     id: implementacao
     attributes:
       label: "Sugestão de Implementação (Opcional)"
       description: "Tem alguma ideia de como isso poderia ser feito?"
+      placeholder: "Ex.: Poderia ser feito usando um datapack simples ou uma nova textura no Resource Pack."
+    validations:
+      required: false
