@@ -1,6 +1,7 @@
 <a id="top"></a>
 # 🐠 PeixudaSMP+
-[![Crie uma Issue!](https://img.shields.io/badge/GitHub-Crie_Uma_Issue-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ainysecs/PeixudaSMP/issues)
+[![Crie uma Issue!][badge-issue]][link-issue]
+[![Baixar Assets][badge-releases]][link-releases]
 
 Bem-vindo(a) ao repositório de assets e arquivos do **PeixudaSMP+**! 
 
@@ -76,3 +77,9 @@ Caso seja viável, poderá ser adicionado algumas destas pastas:
 * **Documento** - Guias de lore/desafios, regras do servidor e manuais.
 
 [![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
+
+[badge-issue]: https://img.shields.io/badge/GitHub-Crie_Uma_Issue-2ea44f?style=for-the-badge&logo=github&logoColor=white
+[link-issue]: https://github.com/Ainysecs/PeixudaSMP/issues
+
+[badge-releases]: https://img.shields.io/badge/GitHub-Baixar_Releases-181717?style=for-the-badge&logo=github&logoColor=white
+[link-releases]: https://github.com/Ainysecs/PeixudaSMP/releases
