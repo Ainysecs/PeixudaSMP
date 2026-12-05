@@ -75,7 +75,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **SkCord** | Addon do Skript para integração e comunicação com o Discord. | *Link pendente* | 🟢 Ativo |
 | **SkinsRestorer** | Restaura e permite alterar skins de jogadores no servidor. | *Link pendente* | 🟢 Ativo |
 | **squaremap** | Gera um mapa dinâmico do mundo acessível pelo navegador. | *Link pendente* | 🟢 Ativo |
-| **Simple Voice Chat** | Adiciona chat de voz dentro do jogo. | [Modrinth]https://modrinth.com/plugin/simple-voice-chat | 🟢 Ativo |
+| **Simple Voice Chat** | Adiciona chat de voz dentro do jogo. | [Modrinth](https://modrinth.com/plugin/simple-voice-chat) | 🟢 Ativo |
 
 ### 🔧 Bibliotecas, Scripts e Dependências
 *Motores de script e bibliotecas base exigidas para que outros plugins funcionem (APIs).*
