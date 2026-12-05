@@ -32,7 +32,7 @@ body:
     attributes:
       label: "Asset Afetado"
       description: "Qual arquivo ou recurso está com problema?"
-      placeholder: "Ex: datapack_custom_crafts.zip ou bloco_pingando.ogg"
+      placeholder: "Ex.: datapack_custom_crafts.zip ou bloco_pingando.ogg"
     validations:
       required: true
 
@@ -41,6 +41,7 @@ body:
     attributes:
       label: "O que aconteceu?"
       description: "Descreva o comportamento inesperado. O que você viu?"
+      placeholder: "Detalhe o bug aqui."
     validations:
       required: true
 
@@ -58,6 +59,7 @@ body:
     attributes:
       label: "O que era esperado?"
       description: "Qual deveria ser o comportamento correto se o bug não existisse?"
+      placeholder: "Ex.: O som deveria tocar apenas uma vez, mas ele fica em loop infinito."
     validations:
       required: true
 
