@@ -48,6 +48,7 @@ body:
     attributes:
       label: "Link para Download (ou Anexo)"
       description: "Cole o link ou faça o upload/arraste o arquivo aqui."
+      placeholder: "Caso seja um link, mande por uma fonte confiável."
     validations:
       required: true
 
