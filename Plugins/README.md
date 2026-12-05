@@ -53,7 +53,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **String Dupers Return** | Restaura o funcionamento da duplicação de linhas. | *Link pendente* | 🟢 Ativo |
 | **TimberZ** | Permite derrubar árvores inteiras quebrando apenas o bloco da base. | [Modrinth](https://modrinth.com/plugin/timberz) | 🟢 Ativo |
 | **TradeCycle** | Facilita a troca e atualização das ofertas dos aldeões sem quebrar a bancada. | *Link pendente* | 🟢 Ativo |
-| **Trashcan** | Adiciona uma lixeira virtual (`/trash`) para descartar itens indesejados. | *Link pendente* | 🟢 Ativo |
+| **Trashcan** | Adiciona algo sobre lixeira (?) | *Link pendente* | 🟢 Ativo |
 | **WaystoneWarps** | Adiciona pedras de teleporte (waystones) para viagem rápida pelo mundo. | *Link pendente* | 🟢 Ativo |
 
 ### ⚡ Otimização e Performance
