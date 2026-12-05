@@ -1,19 +1,22 @@
 name: "📦 Envio de Asset (Admin)"
-description: "Use este template para enviar um novo arquivo para o repositório."
+description: "Use para enviar um novo arquivo para o repositório."
 title: "[Asset]: "
 labels: ["novo-asset", "staff"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Apenas para membros da equipe.** Anexe o arquivo ou link para download abaixo.
+        **Apenas para membros da equipe.** 
+        Preencha os dados abaixo. Se o arquivo for pequeno, você pode arrastá-lo e soltá-lo diretamente no campo de texto abaixo. Se for grande, use o link do Drive/Release.
+
   - type: input
-    id: nome-asset
+    id: nome_asset
     attributes:
       label: "Nome do Asset"
-      placeholder: "Ex: cama_rebaixada.ogg"
+      placeholder: "Ex.: cama_rebaixada.json"
     validations:
       required: true
+
   - type: dropdown
     id: tipo
     attributes:
@@ -30,15 +33,40 @@ body:
         - "🎨 Branding/Mídia"
     validations:
       required: true
-  - type: textarea
-    id: link
+
+  - type: input
+    id: destino
     attributes:
-      label: "Link para Download"
-      description: "Cole o link do Google Drive, Dropbox, etc."
+      label: "Diretório de Destino"
+      description: "Onde este arquivo deve ficar no repositório?"
+      placeholder: "Ex.: ResourcePack/balinha20/assets/minecraft/textures/block"
     validations:
       required: true
+
+  - type: textarea
+    id: link_ou_anexo
+    attributes:
+      label: "Link para Download (ou Anexo)"
+      description: "Cole o link ou faça o upload/arraste o arquivo aqui."
+    validations:
+      required: true
+
   - type: input
     id: autor
     attributes:
       label: "Autor / Créditos"
-      description: "Quem criou este asset?"
+      description: "Quem criou este asset? (Se for você, deixe em branco)"
+      placeholder: "Ex.: Ainysecs"
+
+  - type: checkboxes
+    id: checklist_admin
+    attributes:
+      label: "✅ Checklist do Administrador"
+      description: "Confirme as etapas antes de fechar esta issue."
+      options:
+        - label: "Adicionei/atualizei o arquivo no diretório de destino correto."
+          required: true
+        - label: "Atualizei o catálogo (`README.md` da pasta correspondente)."
+          required: true
+        - label: "Se for um arquivo final (ex: zip do pack), fiz o upload na página de Releases."
+          required: true
