@@ -14,7 +14,7 @@ Aqui você encontra os arquivos organizados por categorias para facilitar a busc
 
 | Diretório | O que é? | Exemplos de Conteúdo | Status |
 | :--- | :--- | :--- | :---: |
-| **[`ServerOST`](./ServerOST)** | Áudios brutos (.ogg/.mp3) | Músicas de fundo, jingles de boss, sons ambientes. | `🟢 Ativo` |
+| **[`ServerOST`](./ServerOST)** | Catálogo de Áudio | Lista de músicas e efeitos. Arquivos via Releases. | `🟢 Ativo` |
 | **[`Plugins`](./Plugins)** | Lista de plugins e links oficiais | Plugins diversos. | `🟢 Ativo` |
 | **[`DataPack`](./DataPack)** | Lógica e mecânica (Server-side) | Receitas customizadas, loot tables, funções avançadas. | `🟡 Planejado` |
 | **[`ResourcePack`](./ResourcePack)** | Visual e Áudio (Client-side) | Texturas, modelos 3D, fontes, UI (isso PODE incluir itens do `ServerOST`). | `🟡 Planejado` |
