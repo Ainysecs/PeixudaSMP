@@ -44,7 +44,7 @@ Como o acervo do servidor é dividido por categorias e cresce constantemente, **
 * 👉 **[Clique aqui para acessar o Catálogo de Áudio (`ServerOST`)](./ServerOST/README.md)** — Músicas de fundo, efeitos sonoros, jingles, etc.
 * 👉 **[Clique aqui para acessar o Catálogo de Plugins (`Plugins`)](./Plugins/README.md)** — Lista de plugins ativos no servidor, funções e links oficiais.
 
-*(Novos catálogos de `DataPack`, `ResourcePack` (e outros) serão adicionados aqui conforme forem ativados).*
+*(Novos catálogos serão adicionados aqui conforme forem ativados).*
 
 ---
 
@@ -58,13 +58,13 @@ Para ter acesso a todos os recursos de uma vez, você pode clonar o repositório
 git clone https://github.com/Ainysecs/PeixudaSMP.git
 ```
 
-> 💡 Dica: Se você só quer um arquivo específico, pode navegar pelo site do GitHub e clicar no `...` no canto direito do arquivo desejado e depois em `Download`.
+> 💡 Dica: Se você só quer um arquivo específico, pode navegar pelo site do GitHub e clicar no `...` no canto direito do arquivo desejado e depois em `Download` (ou ir nas Releases)
 
 ---
 
 ## 💬 Comunidade e Suporte
 
-Precisa de ajuda com os arquivos, quer sugerir algo ou tirar dúvidas? Fale diretamente com um dos colaboradores do projeto ou solicite o acesso ao servidor no Discord por meio de um Issue!
+Precisa de ajuda com os arquivos, quer sugerir algo ou tirar dúvidas? Fale diretamente com um dos colaboradores do projeto ou solicite o acesso ao servidor no Discord por meio de uma Issue!
 
 ---
 
