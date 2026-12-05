@@ -1,35 +1,71 @@
 name: "🐛 Relatório de Bug"
 description: "Relate um erro em um asset (textura, som, datapack, etc)."
 title: "[Bug]: "
-labels: ["bug", "triage"]
+labels: ["bug", "triagem"]
 body:
   - type: markdown
     attributes:
       value: |
-        Obrigado por reportar! Preencha os campos abaixo para nos ajudar a corrigir o problema.
+        Obrigado por reportar! Preencha os campos abaixo com o máximo de detalhes. Se possível, anexe prints ou vídeos.
+
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: "Onde ocorreu o bug?"
+      options:
+        - "🖥️ No Cliente (Texturas, Sons, UI, [...])"
+        - "⚙️ No Servidor (Datapack, Comandos, Lógica, [...])"
+        - "🔗 Ambos / Não sei dizer"
+    validations:
+      required: true
+
   - type: input
-    id: asset-afetado
+    id: versao_mc
+    attributes:
+      label: "Versão do Minecraft"
+      placeholder: "Ex.: 1.20.4"
+    validations:
+      required: true
+
+  - type: input
+    id: asset_afetado
     attributes:
       label: "Asset Afetado"
+      description: "Qual arquivo ou recurso está com problema?"
       placeholder: "Ex: datapack_custom_crafts.zip ou bloco_pingando.ogg"
     validations:
       required: true
+
   - type: textarea
     id: descricao
     attributes:
       label: "O que aconteceu?"
-      description: "Descreva o comportamento inesperado."
+      description: "Descreva o comportamento inesperado. O que você viu?"
     validations:
       required: true
+
   - type: textarea
     id: reproducao
     attributes:
       label: "Passos para reproduzir"
-      placeholder: "1. Entre no servidor\n2. Use o comando /craft\n3. ..."
+      description: "Como podemos fazer esse bug acontecer também?"
+      placeholder: "1. Entre no servidor\n2. Vá até a coordenada X, Y, Z\n3. Use o item X..."
     validations:
       required: true
+
   - type: textarea
     id: esperado
     attributes:
       label: "O que era esperado?"
-      description: "Qual deveria ser o comportamento correto?"
+      description: "Qual deveria ser o comportamento correto se o bug não existisse?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: "Logs, Prints ou Vídeos"
+      description: "Arraste e solte imagens, vídeos ou cole o trecho do log de erro aqui (se houver)."
+      placeholder: "Cole o log aqui ou arraste os arquivos..."
+    validations:
+      required: false
