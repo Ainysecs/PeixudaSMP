@@ -65,7 +65,7 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 | **String Dupers Return** | [![Modrinth][badge-modrinth]][link-string] | Restaura a duplicação de linhas. | --- | 🟢 |
 | **TimberZ** | [![Modrinth][badge-modrinth]][link-timberz] | Derruba a árvore inteira pela base. | --- | 🟢 |
 | **TradeCycle** | [![Modrinth][badge-modrinth]][link-trade] | Cicla ofertas de aldeões sem quebrar a bancada. | --- | 🟢 |
-| **Trashcan** | *Link pendente* | Adiciona algo sobre lixeira (?). | --- | 🟢 |
+| **Trashcan** | *Link pendente* | Adiciona uma lixeira (baú renomeado). | --- | 🟢 |
 | **WaystoneWarps** | [![Modrinth][badge-modrinth]][link-waystone] | Pedras de teleporte (waystones). | --- | 🟢 |
 
 ### ⚡ Otimização e Performance
