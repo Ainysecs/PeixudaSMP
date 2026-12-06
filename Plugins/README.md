@@ -185,6 +185,7 @@ Para colocar o link de um plugin novo ou atualizar um existente:
 <!-- Selos de Plataformas -->
 [badge-modrinth]: https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white
 [badge-spigot]: https://img.shields.io/badge/SpigotMC-EBB773?style=flat-square&logo=spigotmc&logoColor=white
+[badge-hangar]: https://img.shields.io/badge/Hangar-0052CC?style=flat-square&logo=papermc&logoColor=white
 [badge-curse]: https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white
 [badge-github]: https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white
 [badge-site]: https://img.shields.io/badge/🌐_Site_Oficial-0078D7?style=flat-square
