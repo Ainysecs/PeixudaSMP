@@ -1,7 +1,8 @@
 <a id="top"></a>
 # 🐠 PeixudaSMP+
-[![Crie uma Issue!][badge-issue]][link-issue]
 [![Baixar Assets][badge-releases]][link-releases]
+[![Criar um Issue!][badge-issue]][link-issue]
+[![Fazer um Pull Request][badge-pullreq]][link-pullreq]
 
 Bem-vindo(a) ao repositório de assets e arquivos do **PeixudaSMP+**! 
 
@@ -79,8 +80,11 @@ Caso seja viável, poderão ser adicionadas algumas destas pastas...
 
 [![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
 
-[badge-issue]: https://img.shields.io/badge/GitHub-Crie_Uma_Issue-2ea44f?style=for-the-badge&logo=github&logoColor=white
-[link-issue]: https://github.com/Ainysecs/PeixudaSMP/issues
-
 [badge-releases]: https://img.shields.io/badge/GitHub-Baixar_Releases-CD001A?style=for-the-badge&logo=github&logoColor=white
 [link-releases]: https://github.com/Ainysecs/PeixudaSMP/releases
+
+[badge-issue]: https://img.shields.io/badge/GitHub-Criar_Uma_Issue-1f6feb?style=for-the-badge&logo=github&logoColor=white
+[link-issue]: https://github.com/Ainysecs/PeixudaSMP/issues
+
+[badge-pullreq]: https://img.shields.io/badge/GitHub-Fazer_Um_Pull_Request-8250df?style=for-the-badge&logo=github&logoColor=white
+[link-pullreq]: https://github.com/Ainysecs/PeixudaSMP/pulls
