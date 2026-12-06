@@ -55,6 +55,7 @@ Para ter acesso a todos os recursos de uma vez, você pode clonar o repositório
 
 1. Abra o seu terminal.
 2. Clone o repositório:
+
 ```bash
 git clone https://github.com/Ainysecs/PeixudaSMP.git
 ```
@@ -81,5 +82,5 @@ Caso seja viável, poderá ser adicionado algumas destas pastas:
 [badge-issue]: https://img.shields.io/badge/GitHub-Crie_Uma_Issue-2ea44f?style=for-the-badge&logo=github&logoColor=white
 [link-issue]: https://github.com/Ainysecs/PeixudaSMP/issues
 
-[badge-releases]: https://img.shields.io/badge/GitHub-Baixar_Releases-181717?style=for-the-badge&logo=github&logoColor=white
+[badge-releases]: https://img.shields.io/badge/GitHub-Baixar_Releases-CD001A?style=for-the-badge&logo=github&logoColor=white
 [link-releases]: https://github.com/Ainysecs/PeixudaSMP/releases
