@@ -13,7 +13,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 
 Para facilitar a sua vida, a tabela funciona da seguinte forma:
 
-* **🔗 Link:** Direciona para a página oficial de download (Modrinth, Spigot, CurseForge, GitHub ou site oficial). Basta clicar em cima do ícone.
+* **🔗 Link:** Direciona para a página oficial de download (Modrinth, Hangar, Spigot, CurseForge, GitHub ou Site Oficial). Basta clicar em cima do ícone.
 * **💻 Cliente:** Se estiver marcado com [![Cliente][badge-cliente]][link-generico], significa que o recurso possui um mod **OPCIONAL** que o jogador pode instalar no próprio Minecraft para melhorar a experiência (ex: chat de voz, discos customizados). Se estiver **`---`**, o plugin roda 100% no servidor e o jogador não precisa baixar nada.
 * **🟢 Status:** Indica se o plugin está Ativo (🟢), em Teste (🟡) ou Desativado (🔴) no servidor.
 
