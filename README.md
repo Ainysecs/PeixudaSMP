@@ -66,13 +66,13 @@ git clone https://github.com/Ainysecs/PeixudaSMP.git
 
 ## 💬 Comunidade e Suporte
 
-Precisa de ajuda com os arquivos, quer sugerir algo ou tirar dúvidas? Fale diretamente com um dos colaboradores do projeto ou solicite o acesso ao servidor no Discord por meio de uma Issue!
+Precisa de ajuda com os arquivos, quer sugerir algo ou tirar dúvidas? Fale diretamente com um dos colaboradores do projeto. Para solicitar acesso ao servidor, abra uma Issue de Solicitação de Acesso.
 
 ---
 
 ## 🔮 Diretórios Futuros (Ideias)
 
-Caso seja viável, poderá ser adicionado algumas destas pastas:
+Caso seja viável, poderão ser adicionadas algumas destas pastas...
 
 * **Mapas** - Backups de construções ou o mundo em si.
 * **Documento** - Guias de lore/desafios, regras do servidor e manuais.
