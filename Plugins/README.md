@@ -50,7 +50,7 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 | **AnvilUnlocker** | [![Modrinth][badge-modrinth]][link-anvil] | Remove o limite de custo da bigorna. | --- | 🟢 |
 | **AxGraves** | [![Modrinth][badge-modrinth]][link-axgraves] | Cria túmulos com itens ao morrer. | --- | 🟢 |
 | **ClickMobs** | [![CurseForge][badge-curse]][link-clickmobs] | Transporte de mobs clicando neles. | --- | 🟢 |
-| **CuringTome** | [![Modrinth][badge-modrinth]][link-curingtome] | ? | --- | 🟢 |
+| **CuringTome** | [![Modrinth][badge-modrinth]][link-curingtome] | Facilita o processo de cura de aldeões para obter descontos. | --- | 🟢 |
 | **DoubleDoors** | [![Modrinth][badge-modrinth]][link-doubledoors] | Abre portas duplas simultaneamente. | --- | 🟢 |
 | **Elevator** | [![Modrinth][badge-modrinth]][link-elevator] | Elevadores funcionais com blocos. | --- | 🟢 |
 | **ExcellentEnchants** | [![Modrinth][badge-modrinth]][link-excellent] | Novos encantamentos customizados. | --- | 🟢 |
@@ -107,7 +107,7 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 | **SkBee** | [![Modrinth][badge-modrinth]][link-skbee] | Addon Skript (NBT, scoreboards, etc). | --- | 🟢 |
 | **SCore** | [![Modrinth][badge-modrinth]][link-score] | Biblioteca núcleo Ssomar. | --- | 🟢 |
 | **Skript** | [![Modrinth][badge-modrinth]][link-skript] | Criação de mecânicas e comandos. | --- | 🟢 |
-| **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | ? | --- | 🟢 |
+| **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Addon do Skript para manipulação avançada de classes Java (Reflection). | --- | 🟢 |
 | **Vault** | *Link pendente* | ? | --- | 🟢 |
 
 ---
