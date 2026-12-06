@@ -108,7 +108,7 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 | **SCore** | [![Modrinth][badge-modrinth]][link-score] | Biblioteca núcleo Ssomar. | --- | 🟢 |
 | **Skript** | [![Modrinth][badge-modrinth]][link-skript] | Criação de mecânicas e comandos. | --- | 🟢 |
 | **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Addon do Skript para manipulação avançada de classes Java (Reflection). | --- | 🟢 |
-| **Vault** | *Link pendente* | ? | --- | 🟢 |
+| **Vault** | [![Modrinth][badge-modrinth]][link-vault] | API base de integração para economia, permissões e chat. | --- | 🟢 |
 
 ---
 
@@ -269,4 +269,4 @@ Para colocar o link de um plugin novo ou atualizar um existente:
 [link-score]: https://modrinth.com/plugin/score
 [link-skript]: https://modrinth.com/plugin/skript
 [link-skreflect]: https://github.com/SkriptLang/skript-reflect/
-[link-vault]: # (url aqui)
+[link-vault]: https://modrinth.com/plugin/vaultunlocked
