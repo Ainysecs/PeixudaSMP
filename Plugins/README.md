@@ -73,7 +73,9 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
+| **DHSupport** | [![Modrinth][badge-modrinth]][link-dh] | Suporte server-side para o mod Distant Horizons. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
 | **Fast Leaf Decay** | [![Modrinth][badge-modrinth]][link-fld] | Folhas somem rápido após cortar madeira. | --- | 🟢 |
+| **VoxyServerSide** | [![Modrinth][badge-modrinth]][link-voxy] | Suporte server-side para o mod Voxy. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
 
 ### 🎨 Visual, Áudio e Social
 *Skins, mapas web, quadros customizados, integração com Discord e chat de voz.*
@@ -240,7 +242,9 @@ Para colocar o link de um plugin novo ou atualizar um existente:
 [link-waystone]: https://modrinth.com/plugin/waystone-warps
 
 <!-- Otimização e Performance -->
+[link-dh]: https://modrinth.com/plugin/distant-horizons-support
 [link-fld]: https://modrinth.com/plugin/fast-leaf-decay
+[link-voxy]: https://modrinth.com/plugin/voxy-server-side
 
 <!-- Visual, Audio, Social -->
 [link-biome]: https://modrinth.com/plugin/custombiomecolors_continue
