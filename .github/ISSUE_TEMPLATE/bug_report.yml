@@ -22,8 +22,8 @@ body:
   - type: input
     id: versao_mc
     attributes:
-      label: "Versão do Minecraft"
-      placeholder: "Ex.: 1.20.4"
+      label: "Versão do Minecraft e Cliente/Loader"
+      placeholder: "Ex.: 1.20.4 (Fabric)"
     validations:
       required: true
 
@@ -67,7 +67,7 @@ body:
     id: evidencias
     attributes:
       label: "Logs, Prints ou Vídeos"
-      description: "Arraste e solte imagens, vídeos ou cole o trecho do log de erro aqui (se houver)."
+      description: "Arraste e solte imagens, vídeos ou cole o trecho do log de erro aqui (se houver). Para logs muito longos, use um serviço de paste (como mclo.gs) e cole o link aqui."
       placeholder: "Cole o log aqui ou arraste os arquivos..."
     validations:
       required: false
