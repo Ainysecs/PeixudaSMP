@@ -1,0 +1,87 @@
+name: "⚖️ Direitos Autorais"
+description: "Solicite a remoção de uma obra de terceiros ou a adição de créditos."
+title: "[Legal]: "
+labels: ["legal", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Atenção:** Este formulário é exclusivo para **criadores de conteúdo** ou representantes legais solicitando a remoção de assets ou a atualização de créditos.
+        
+        *Não utilize este espaço para sugestões de músicas, bugs ou suporte.*
+        Pedidos falsos ou abusivos serão reportados ao GitHub.
+
+  - type: dropdown
+    id: tipo_solicitacao
+    attributes:
+      label: "Tipo de Solicitação"
+      options:
+        - "Adicionar os devidos créditos"
+        - "Remover a obra do servidor"
+        - "Alterar a forma como a obra está sendo usada"
+    validations:
+      required: true
+
+  - type: input
+    id: nome_solicitante
+    attributes:
+      label: "Seu Nome ou Entidade"
+      description: "Nome do autor original ou estúdio que detém os direitos."
+      placeholder: "Ex.: Lumine / MeStudio"
+    validations:
+      required: true
+
+  - type: input
+    id: contato
+    attributes:
+      label: "Contato (E-mail ou Discord)"
+      description: "Para onde a administração enviará a resposta."
+      placeholder: "Ex.: artista@email.com ou @usuario"
+    validations:
+      required: true
+
+  - type: textarea
+    id: obra_original
+    attributes:
+      label: "Link / Referência da Obra Original"
+      description: "Onde podemos ver a obra original?"
+      placeholder: "Ex.: Link do Spotify, vídeo original no YouTube, página do jogo..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: localizacao_servidor
+    attributes:
+      label: "Localização no Nosso Servidor"
+      description: "Onde a sua obra está sendo usada? Seja o mais específico possível."
+      placeholder: "Ex.: Está no áudio do Boss X, ou na textura do bloco Y do Resource Pack."
+    validations:
+      required: true
+
+  - type: textarea
+    id: detalhes_alteracao
+    attributes:
+      label: "Como deseja ser creditado / Alteração desejada (Opcional)"
+      description: "Preencha apenas se escolheu adicionar créditos ou alterar o uso da obra."
+      placeholder: "Ex.: Incluir meu nome e link na descrição do pacote ou ajustar o uso em eventos."
+    validations:
+      required: false
+
+  - type: textarea
+    id: prova_autoria
+    attributes:
+      label: "Prova de Autoria"
+      description: "Descreva brevemente como podemos verificar que você é o criador."
+      placeholder: "Ex.: Conta oficial, marca d'água, contrato."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: termos_legais
+    attributes:
+      label: "Declaração Legal"
+      options:
+        - label: "Declaro, de boa-fé, que sou o autor original ou representante legal desta obra e que as informações enviadas são verdadeiras."
+          required: true
+        - label: "Entendo que a administração do servidor analisará o pedido e poderá solicitar mais informações."
+          required: true
