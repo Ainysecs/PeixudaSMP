@@ -3,7 +3,7 @@
 
 [![Voltar ao Catálogo OST](https://img.shields.io/badge/⬅️_Voltar_ao_Cat%C3%A1logo_OST-333333?style=for-the-badge)](../README.md)
 
-Faixas e ambientes referentes ao produto **Doors** utilizados no **PeixudaSMP+**.
+Faixas referentes ao jogo **Doors** utilizados no **PeixudaSMP+**.
 
 ---
 
@@ -39,6 +39,6 @@ Faixas e ambientes referentes ao produto **Doors** utilizados no **PeixudaSMP+**
 ---
 
 ## 📌 Regras e Direitos
-As instruções de uso no Resource Pack, como adicionar novas faixas e o aviso de direitos autorais aplicam-se de forma geral ao catálogo e ficam centralizadas no [README principal da OST](../README.md).
+As instruções de uso no Resource Pack, como adicionar novas faixas e o aviso de direitos autorais aplicam-se de forma geral ao catálogo e ficam centralizadas no [README principal da OST](..).
 
 [![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
