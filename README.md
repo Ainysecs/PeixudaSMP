@@ -53,7 +53,7 @@ git clone https://github.com/Ainysecs/PeixudaSMP.git
 
 ## 💬 Comunidade e Suporte
 
-Precisa de ajuda com os pacotes, quer enviar uma sugestão ou relatar um problema? Abra um [Issue](https://www.google.com/search?q=/Ainysecs/PeixudaSMP/issues/new/choose) usando o template adequado — incluindo **Solicitação de Acesso** para entrar no servidor ou falar com a equipe.
+Precisa de ajuda com os pacotes, quer enviar uma sugestão ou relatar um problema? Abra um Issue usando o template adequado.
 
 ---
 
