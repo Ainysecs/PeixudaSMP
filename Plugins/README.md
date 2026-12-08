@@ -19,11 +19,8 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 
 ---
 
-*📅 Última atualização deste catálogo: **06/12/2026**.*
-
----
-
 ## 📋 Lista de Plugins
+*📅 Última atualização deste catálogo: **06/12/2026**.*
 
 ### 🛡️ Administração e Proteção
 *Gerenciamento do servidor, permissões, logs, compatibilidade de versão e proteção contra griefing.*
