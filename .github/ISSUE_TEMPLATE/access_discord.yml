@@ -10,12 +10,22 @@ body:
         Obrigado pelo interesse em entrar no **PeixudaSMP+**! 
         Preencha os dados abaixo para que a nossa equipe possa analisar o seu perfil.
 
+  - type: dropdown
+    id: edicao_mc
+    attributes:
+      label: "Edição do Minecraft"
+      options:
+        - "Java Edition"
+        - "Bedrock Edition"
+    validations:
+      required: true
+
   - type: input
     id: nick_minecraft
     attributes:
       label: "Nick no Minecraft"
-      description: "Digite o seu nick exato dentro do jogo."
-      placeholder: "Ex.: Ainysecs"
+      description: "Mande o nickname exato. Se for Bedrock, informe a Gamertag usado no jogo."
+      placeholder: "Ex.: Devilmackro"
     validations:
       required: true
 
@@ -24,7 +34,7 @@ body:
     attributes:
       label: "Usuário do Discord"
       description: "Para onde enviaremos o convite caso aprovado."
-      placeholder: "Ex.: @ainysecs"
+      placeholder: "Ex.: @noisybest"
     validations:
       required: true
 
