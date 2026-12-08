@@ -3,7 +3,7 @@
 
 [![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](..)
 
-Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSMP+**. — *📅 Última atualização: **08/12/2026**.*
+Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSMP+**.
 > 📦 **Para baixar todos os arquivos originais, acesse a página de [Releases](https://github.com/Ainysecs/PeixudaSMP/releases).**
 
 ---
