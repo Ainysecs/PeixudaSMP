@@ -70,9 +70,9 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
-| **DHSupport** | [![Modrinth][badge-modrinth]][link-dh] | Suporte server-side para o mod Distant Horizons. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
+| **DHSupport** | [![Modrinth][badge-modrinth]][link-dh] | Suporte para o mod Distant Horizons. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
 | **Fast Leaf Decay** | [![Modrinth][badge-modrinth]][link-fld] | Folhas somem rápido após cortar madeira. | - | 🟢 |
-| **VoxyServerSide** | [![Modrinth][badge-modrinth]][link-voxy] | Suporte server-side para o mod Voxy. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
+| **VoxyServerSide** | [![Modrinth][badge-modrinth]][link-voxy] | Suporte para o mod Voxy. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
 
 ### 🎨 Visual, Áudio e Social
 *Skins, mapas web, quadros customizados, integração com Discord e chat de voz.*
