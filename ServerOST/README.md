@@ -19,7 +19,7 @@ Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSM
 *Cada produto ou coleção fica em seu próprio `README.md` para manter o catálogo leve e fácil de atualizar.*
 
 | 📁 Pasta / Obra | 🎵 Quantidade | 📝 Descrição | 🔗 Catálogo |
-| :--- | :--- | :--- | :---: |
+| :--- | :---: | :--- | :---: |
 | **`doors/`** | 9 | Trilhas, temas e ambientes do Doors. | [Abrir](doors/README.md) |
 
 <div align="left">
