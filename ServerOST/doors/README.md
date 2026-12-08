@@ -37,6 +37,6 @@ Faixas referentes ao jogo **Doors** utilizados no **PeixudaSMP+**.
 ---
 
 ## 📌 Regras e Direitos
-As instruções de uso no Resource Pack, como adicionar novas faixas e o aviso de direitos autorais aplicam-se de forma geral ao catálogo e ficam centralizadas no [README principal da OST](..). O conteúdo é baixado nas Releases.
+As instruções de uso e o aviso de direitos autorais aplicam-se de forma geral ao catálogo e ficam centralizadas no [README do ServerOST](..). O conteúdo é baixado nas Releases.
 
 [![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
