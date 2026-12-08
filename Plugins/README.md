@@ -3,7 +3,7 @@
 
 [![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](..)
 
-Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**. — *📅 Última atualização deste catálogo: **08/12/2026**.*
+Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 
 ---
 
