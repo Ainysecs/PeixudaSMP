@@ -26,7 +26,6 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**. — *📅 Ú
 ---
 
 ## 📋 Lista de Plugins
-*📅 Última atualização deste catálogo: **08/12/2026**.*
 
 ### 🛡️ Administração e Proteção
 *Gerenciamento do servidor, permissões, logs, compatibilidade de versão e proteção contra griefing.*
