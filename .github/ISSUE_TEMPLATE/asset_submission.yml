@@ -1,13 +1,13 @@
 name: "📦 Envio de Asset (Admin)"
-description: "Use para enviar um novo arquivo para o repositório."
+description: "[Registro] Use para enviar um novo arquivo para o repositório."
 title: "[Asset]: "
 labels: ["novo-asset", "staff"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Apenas para membros da equipe.** 
-        Preencha os dados abaixo. Se o arquivo for pequeno, você pode arrastá-lo e soltá-lo diretamente no campo de texto abaixo. Se for grande, use o link do Drive/Release.
+        **Atenção:** Este formulário serve para **registrar o que deve ser adicionado** ao servidor/repositório. 
+        Após o envio, alguém responsável fará a integração e a atualização da Release (não é necessário que você publique a Release).
 
   - type: input
     id: nome_asset
@@ -65,9 +65,7 @@ body:
       label: "✅ Checklist do Administrador"
       description: "Confirme as etapas antes de fechar esta issue."
       options:
-        - label: "Adicionei/atualizei o arquivo no diretório de destino correto."
+        - label: "Declaro que o arquivo/link está disponível e os dados (tipo, destino e autoria) estão corretos para revisão."
           required: true
-        - label: "Atualizei o catálogo (`README.md` da pasta correspondente)."
-          required: true
-        - label: "Se for um arquivo final (ex: zip do pack), fiz o upload na página de Releases."
+        - label: "Estou ciente de que este registro serve para a equipe processar e publicar o asset no repositório/release."
           required: true
