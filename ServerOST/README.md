@@ -10,18 +10,17 @@ Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSM
 <a id="indice"></a>
 ## 📑 Índice
 
-- [🗂️ Catálogos por Produto](#-catálogos-por-produto)
-- [📖 Instruções para a Equipe](#-instruções-para-a-equipe)
-- [⚖️ Direitos Autorais](#-direitos-autorais)
+- [🗂️ Catálogos por Produto](#%EF%B8%8F-catálogos-por-produto)
+- [⚖️ Direitos Autorais](#%EF%B8%8F-direitos-autorais)
 
 ---
 
 ## 🗂️ Catálogos por Produto
 *Cada produto ou coleção fica em seu próprio `README.md` para manter o catálogo leve e fácil de atualizar.*
 
-| 📁 Pasta / Produto | 🎵 Coleções / Escopo | 📝 Descrição | 🔗 Catálogo |
+| 📁 Pasta / Obra | 🎵 Quantidade | 📝 Descrição | 🔗 Catálogo |
 | :--- | :--- | :--- | :---: |
-| **`doors/`** | Hollow Update | Trilhas, temas e ambientes do Doors. | [Abrir](doors/README.md) |
+| **`doors/`** | 9 | Trilhas, temas e ambientes do Doors. | [Abrir](doors/README.md) |
 
 <div align="left">
   <a href="#indice">
