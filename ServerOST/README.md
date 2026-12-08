@@ -3,26 +3,33 @@
 
 [![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](..)
 
-Bem-vindo(a) ao catálogo de trilhas sonoras e efeitos do **PeixudaSMP+**.
-> *📅 Última atualização: 08/12/2026.*
+Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSMP+**. — *📅 Última atualização: **08/12/2026**.*
 
 ---
 
-## 🎼 Lista de Músicas
+<a id="indice"></a>
+## 📑 Índice
 
-| 📁 Arquivo | 🎵 Nome da Música | ⏱️ Duração | 👤 Autor |
-| :--- | :--- | :---: | :--- |
-| `doors_inside_the_estate_hollow_update.mp3` | Inside The Estate | `02:09` | Doors |
-| `doors_inside_the_vault_hollow_update.mp3` | Inside The Vault | `00:37` | Doors |
-| `doors_leaving_the_vault_hollow_update.mp3` | Leaving The Vault | `02:06` | Doors |
-| `doors_rip_terminal_hollow_update.mp3` | RIP Terminal | `01:11` | Doors |
-| `doors_the_courtyard_hollow_update.mp3` | The Courtyard | `00:40` | Doors |
-| `doors_the_estate_hollow_update.mp3` | The Estate | `01:08` | Doors |
-| `doors_the_vault_ambience_hollow_update.mp3` | The Vault Ambience | `01:28` | Doors |
-| `doors_the_vault_theme_hollow_update.mp3` | The Vault Theme | `00:31` | Doors |
-| `doors_vault_cleared_hollow_update.mp3` | Vault Cleared | `00:26` | Doors |
+- [🗂️ Catálogos por Produto](#-catálogos-por-produto)
+- [📖 Instruções para a Equipe](#-instruções-para-a-equipe)
+- [⚖️ Direitos Autorais](#-direitos-autorais)
 
-📦 **Para baixar todos os arquivos originais, acesse a página de [Releases](https://github.com/Ainysecs/PeixudaSMP/releases).**
+---
+
+## 🗂️ Catálogos por Produto
+*Cada produto ou coleção fica em seu próprio `README.md` para manter o catálogo leve e fácil de atualizar.*
+
+| 📁 Pasta / Produto | 🎵 Coleções / Escopo | 📝 Descrição | 🔗 Catálogo |
+| :--- | :--- | :--- | :---: |
+| **`doors/`** | Hollow Update | Trilhas, temas e ambientes do Doors. | [Abrir](doors/README.md) |
+
+<div align="left">
+  <a href="#indice">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
+  </a>
+</div>
+
+> 📦 **Para baixar todos os arquivos originais, acesse a página de [Releases](https://github.com/Ainysecs/PeixudaSMP/releases).**
 
 ---
 
@@ -31,23 +38,23 @@ Bem-vindo(a) ao catálogo de trilhas sonoras e efeitos do **PeixudaSMP+**.
 <br>
 
 ### 🛠️ Como usar estas músicas no Minecraft
-Para que o jogador escute essas músicas, elas precisam estar dentro de um **Resource Pack**.
-1. Baixe o arquivo desejado (recomenda-se o formato `.ogg` para o jogo, o `.mp3` serve apenas como backup original).
-2. Coloque-o dentro da pasta `assets/minecraft/sounds/` do seu Resource Pack (respeitando as subpastas, se houver).
-3. Configure o arquivo `sounds.json` para que o Minecraft reconheça o som.
-4. Se for usar plugins (como o *OpenAudioMC* ou *NoteBlockAPI*), siga a documentação do plugin.
+Para que o jogador escute essas faixas, elas precisam estar configuradas em um **Resource Pack** (ou sistema de áudio compatível do servidor).
+1. Baixe o arquivo desejado (recomenda-se o formato `.ogg` para o jogo; `.mp3` serve como backup/referência original).
+2. Coloque o arquivo dentro de `assets/minecraft/sounds/` do Resource Pack, respeitando as subpastas.
+3. Configure o `sounds.json` para o cliente reconhecer o evento sonoro.
+4. Se utilizar plugins de áudio (como *OpenAudioMC* ou *NoteBlockAPI*), siga o padrão configurado para o servidor.
 
-### 📝 Como adicionar uma nova música no catálogo
-1. **Padronize o nome:** Use tudo minúsculo, underline e sem acentos (ex: `combate_musica_forte.ogg`).
-2. **Faça o upload** do arquivo na pasta correspondente da estrutura (ex: `ambient/structure`, `event`, `boss`, etc).
-3. Volte neste README e adicione uma nova linha na tabela acima com os dados da faixa.
-4. Faça o commit das alterações.
+### 📝 Como adicionar um produto ou música nova
+1. **Padronize os nomes:** Use letras minúsculas, underline (`_`) e sem acentos para arquivos (ex.: `combate_musica_forte.ogg`), e minúsculas com hífen (`-`) para pastas/arquivos `.md`.
+2. **Crie ou abra o catálogo do produto:** Se for uma origem nova, crie a pasta e o `README.md` correspondente (ex.: `doors/README.md`) e adicione a linha na tabela **Catálogos por Produto** acima.
+3. **Adicione a faixa:** Insira a linha na tabela do produto com arquivo, nome, duração e autor.
+4. **Atualize e faça o commit:** Atualize a data de última atualização no topo (quando houver mudança relevante) e envie o commit.
 
 </details>
 
 ---
 
 ## ⚖️ Direitos Autorais
-Não reivindicamos a autoria de faixas de terceiros. Elas podem ser removidas a qualquer momento deste projeto.
+Não reivindicamos a autoria de faixas de terceiros. Conteúdos de terceiros podem ser removidos ou substituídos a qualquer momento neste projeto.
 
 [![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
