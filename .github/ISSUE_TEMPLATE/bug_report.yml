@@ -89,6 +89,15 @@ body:
       required: true
 
   - type: textarea
+    id: possivel_solucao
+    attributes:
+      label: "Possível solução ou sugestão"
+      description: "Opcional. Se você já testou algo, encontrou um contorno ou tem ideia da causa, escreva aqui."
+      placeholder: "Ex.: Desativar o shader X resolveu temporariamente, ou parece ser falta de referência no JSON..."
+    validations:
+      required: false
+
+  - type: textarea
     id: evidencias
     attributes:
       label: "Logs, Prints ou Vídeos"
