@@ -4,6 +4,7 @@
 [![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](..)
 
 Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSMP+**. — *📅 Última atualização: **08/12/2026**.*
+> 📦 **Para baixar todos os arquivos originais, acesse a página de [Releases](https://github.com/Ainysecs/PeixudaSMP/releases).**
 
 ---
 
@@ -27,8 +28,6 @@ Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSM
     <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
   </a>
 </div>
-
-> 📦 **Para baixar todos os arquivos originais, acesse a página de [Releases](https://github.com/Ainysecs/PeixudaSMP/releases).**
 
 ---
 
