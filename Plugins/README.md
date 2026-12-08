@@ -1,69 +1,69 @@
 <a id="top"></a>
 # 🧩 Plugins - Catálogo do Servidor
 
-[![Voltar ao README Principal](https://img.shields.io/badge/⬅️_VOLTAR_AO_README_PRINCIPAL-gray?style=for-the-badge)](../README.md)
+[![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](..)
 
 Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
-
-> 💡 **Dica de Navegação:** Use o ícone de lista (índice) no canto superior direito do GitHub para pular direto para a categoria desejada.
 
 ---
 
 ### 📖 Como ler este catálogo (Legenda)
 
-Para facilitar a sua vida, a tabela funciona da seguinte forma:
-
 * **🔗 Link:** Direciona para a página oficial de download (Modrinth, Hangar, Spigot, CurseForge, GitHub ou Site Oficial). Basta clicar em cima do ícone.
-* **💻 Cliente:** Se estiver marcado com [![Cliente][badge-cliente]][link-generico], significa que o recurso possui um mod **OPCIONAL** que o jogador pode instalar no próprio Minecraft para melhorar a experiência (ex: chat de voz, discos customizados). Se estiver **`---`**, o plugin roda 100% no servidor e o jogador não precisa baixar nada.
+
+* **💻 Cliente:** Se estiver marcado com [![Cliente][badge-cliente]][link-generico], significa que o recurso possui um mod **OPCIONAL** que o jogador pode instalar no próprio Minecraft para melhorar a experiência (ex: chat de voz, discos customizados). Se estiver **`-`**, o plugin roda 100% no servidor e o jogador não precisa baixar nada.
+
 * **🟢 Status:** Indica se o plugin está Ativo (🟢), em Teste (🟡) ou Desativado (🔴) no servidor.
+
+> 💡 **Dica de Navegação:** Use o ícone de lista (índice) no canto superior direito do GitHub para pular direto para a categoria desejada.
 
 ---
 
 ## 📋 Lista de Plugins
-*📅 Última atualização deste catálogo: **06/12/2026**.*
+*📅 Última atualização deste catálogo: **08/12/2026**.*
 
 ### 🛡️ Administração e Proteção
 *Gerenciamento do servidor, permissões, logs, compatibilidade de versão e proteção contra griefing.*
 
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
-| **AutoUpdatePlugins** | [![Modrinth][badge-modrinth]][link-autoupdate] | Atualiza os plugins automaticamente. | --- | 🟢 |
-| **CoreProtect** | [![Modrinth][badge-modrinth]][link-coreprotect] | Log e rollback contra griefing. | --- | 🔴 |
-| **FastAsyncWorldEdit** | [![Modrinth][badge-modrinth]][link-fawe] | Edição de mapas em massa e assíncrona (FAWE). | --- | 🟢 |
-| **floodgate** | [![Site][badge-site]][link-floodgate] | Entrada de Bedrock sem conta Java. | --- | 🟢 |
-| **GeyserMC** | [![Site][badge-site]][link-geyser] | Ponte de compatibilidade Bedrock -> Java. | --- | 🟢 |
-| **LuckPerms** | [![Modrinth][badge-modrinth]][link-luckperms] | Gerenciamento de cargos e permissões. | --- | 🟢 |
-| **nLogin** | [![Site][badge-site]][link-nlogin] | Sistema de login e proteção de contas. | --- | 🟢 |
-| **PlugManX** | [![Modrinth][badge-modrinth]][link-plugmanx] | Gerencia plugins sem reiniciar o servidor. | --- | 🟢 |
-| **ViaBackwards** | [![Modrinth][badge-modrinth]][link-viabackwards] | Conexão de versões antigas do MC. | --- | 🟢 |
-| **ViaVersion** | [![Modrinth][badge-modrinth]][link-viaversion] | Conexão de versões novas do MC. | --- | 🟢 |
-| **WorldGuard** | [![Modrinth][badge-modrinth]][link-worldguard] | Proteção de áreas e regiões. | --- | 🟢 |
+| **AutoUpdatePlugins** | [![Modrinth][badge-modrinth]][link-autoupdate] | Atualiza os plugins automaticamente. | - | 🟢 |
+| **CoreProtect** | [![Modrinth][badge-modrinth]][link-coreprotect] | Log e rollback contra griefing. | - | 🔴 |
+| **FastAsyncWorldEdit** | [![Modrinth][badge-modrinth]][link-fawe] | Edição de mapas em massa e assíncrona (FAWE). | - | 🟢 |
+| **floodgate** | [![Site][badge-site]][link-floodgate] | Entrada de Bedrock sem conta Java. | - | 🟢 |
+| **GeyserMC** | [![Site][badge-site]][link-geyser] | Ponte de compatibilidade Bedrock -> Java. | - | 🟢 |
+| **LuckPerms** | [![Modrinth][badge-modrinth]][link-luckperms] | Gerenciamento de cargos e permissões. | - | 🟢 |
+| **nLogin** | [![Site][badge-site]][link-nlogin] | Sistema de login e proteção de contas. | - | 🟢 |
+| **PlugManX** | [![Modrinth][badge-modrinth]][link-plugmanx] | Gerencia plugins sem reiniciar o servidor. | - | 🟢 |
+| **ViaBackwards** | [![Modrinth][badge-modrinth]][link-viabackwards] | Conexão de versões antigas do MC. | - | 🟢 |
+| **ViaVersion** | [![Modrinth][badge-modrinth]][link-viaversion] | Conexão de versões novas do MC. | - | 🟢 |
+| **WorldGuard** | [![Modrinth][badge-modrinth]][link-worldguard] | Proteção de áreas e regiões. | - | 🟢 |
 
 ### ⚙️ Mecânicas e Gameplay
 *Alterações na jogabilidade, sistemas customizados, teleporte, utilidades e progressão.*
 
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
-| **AnvilUnlocker** | [![Modrinth][badge-modrinth]][link-anvil] | Remove o limite de custo da bigorna. | --- | 🟢 |
-| **AxGraves** | [![Modrinth][badge-modrinth]][link-axgraves] | Cria túmulos com itens ao morrer. | --- | 🟢 |
-| **ClickMobs** | [![CurseForge][badge-curse]][link-clickmobs] | Transporte de mobs clicando neles. | --- | 🟢 |
-| **CuringTome** | [![Modrinth][badge-modrinth]][link-curingtome] | Facilita o processo de cura de aldeões para obter descontos. | --- | 🟢 |
-| **DoubleDoors** | [![Modrinth][badge-modrinth]][link-doubledoors] | Abre portas duplas simultaneamente. | --- | 🟢 |
-| **Elevator** | [![Modrinth][badge-modrinth]][link-elevator] | Elevadores funcionais com blocos. | --- | 🟢 |
-| **ExcellentEnchants** | [![Modrinth][badge-modrinth]][link-excellent] | Novos encantamentos customizados. | --- | 🟢 |
-| **FakePlayer-CE** | [![Modrinth][badge-modrinth]][link-fakeplayer] | Cria jogadores falsos para ações automatizadas. | --- | 🟢 |
-| **FastXPPickup** | [![SpigotMC][badge-spigot]][link-fastxp] | Coleta de XP otimizada e acelerada. | --- | 🟢 |
-| **InstaRestock** | [![Modrinth][badge-modrinth]][link-insta] | Reabastece trocas de aldeões. | --- | 🟢 |
-| **Minecart Trains** | [![Modrinth][badge-modrinth]][link-minecart] | Trens de carrinhos de mina. | --- | 🟢 |
-| **MyPet** | [![Modrinth][badge-modrinth]][link-mypet] | Transforma animais em pets. | --- | 🔴 |
-| **ShapelessPortals** | [![Modrinth][badge-modrinth]][link-shapeless] | Portais do Nether de tamanhos livres. | --- | 🟢 |
-| **SimpleTpa** | [![Modrinth][badge-modrinth]][link-simpletpa] | Teleporte entre jogadores. | --- | 🟢 |
-| **Sit** | [![Modrinth][badge-modrinth]][link-sit] | Sentar em escadas. | --- | 🟢 |
-| **String Dupers Return** | [![Modrinth][badge-modrinth]][link-string] | Restaura a duplicação de linhas. | --- | 🟢 |
-| **TimberZ** | [![Modrinth][badge-modrinth]][link-timberz] | Derruba a árvore inteira pela base. | --- | 🟢 |
-| **TradeCycle** | [![Modrinth][badge-modrinth]][link-trade] | Cicla ofertas de aldeões sem quebrar a bancada. | --- | 🟢 |
-| **Trashcan** | [![Modrinth][badge-modrinth]][link-trashcan] | Adiciona uma lixeira (baú renomeado). | --- | 🟢 |
-| **WaystoneWarps** | [![Modrinth][badge-modrinth]][link-waystone] | Pedras de teleporte (waystones). | --- | 🟢 |
+| **AnvilUnlocker** | [![Modrinth][badge-modrinth]][link-anvil] | Remove o limite de custo da bigorna. | - | 🟢 |
+| **AxGraves** | [![Modrinth][badge-modrinth]][link-axgraves] | Cria túmulos com itens ao morrer. | - | 🟢 |
+| **ClickMobs** | [![CurseForge][badge-curse]][link-clickmobs] | Transporte de mobs clicando neles. | - | 🟢 |
+| **CuringTome** | [![Modrinth][badge-modrinth]][link-curingtome] | Facilita o processo de cura de aldeões para obter descontos. | - | 🟢 |
+| **DoubleDoors** | [![Modrinth][badge-modrinth]][link-doubledoors] | Abre portas duplas simultaneamente. | - | 🟢 |
+| **Elevator** | [![Modrinth][badge-modrinth]][link-elevator] | Elevadores funcionais com blocos. | - | 🟢 |
+| **ExcellentEnchants** | [![Modrinth][badge-modrinth]][link-excellent] | Novos encantamentos customizados. | - | 🟢 |
+| **FakePlayer-CE** | [![Modrinth][badge-modrinth]][link-fakeplayer] | Cria jogadores falsos para ações automatizadas. | - | 🟢 |
+| **FastXPPickup** | [![SpigotMC][badge-spigot]][link-fastxp] | Coleta de XP otimizada e acelerada. | - | 🟢 |
+| **InstaRestock** | [![Modrinth][badge-modrinth]][link-insta] | Reabastece trocas de aldeões. | - | 🟢 |
+| **Minecart Trains** | [![Modrinth][badge-modrinth]][link-minecart] | Trens de carrinhos de mina. | - | 🟢 |
+| **MyPet** | [![Modrinth][badge-modrinth]][link-mypet] | Transforma animais em pets. | - | 🔴 |
+| **ShapelessPortals** | [![Modrinth][badge-modrinth]][link-shapeless] | Portais do Nether de tamanhos livres. | - | 🟢 |
+| **SimpleTpa** | [![Modrinth][badge-modrinth]][link-simpletpa] | Teleporte entre jogadores. | - | 🟢 |
+| **Sit** | [![Modrinth][badge-modrinth]][link-sit] | Sentar em escadas. | - | 🟢 |
+| **String Dupers Return** | [![Modrinth][badge-modrinth]][link-string] | Restaura a duplicação de linhas. | - | 🟢 |
+| **TimberZ** | [![Modrinth][badge-modrinth]][link-timberz] | Derruba a árvore inteira pela base. | - | 🟢 |
+| **TradeCycle** | [![Modrinth][badge-modrinth]][link-trade] | Cicla ofertas de aldeões sem quebrar a bancada. | - | 🟢 |
+| **Trashcan** | [![Modrinth][badge-modrinth]][link-trashcan] | Adiciona uma lixeira (baú renomeado). | - | 🟢 |
+| **WaystoneWarps** | [![Modrinth][badge-modrinth]][link-waystone] | Pedras de teleporte (waystones). | - | 🟢 |
 
 ### ⚡ Otimização e Performance
 *Plugins focados em manter o TPS estável e otimizar processos do mundo.*
@@ -71,7 +71,7 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
 | **DHSupport** | [![Modrinth][badge-modrinth]][link-dh] | Suporte server-side para o mod Distant Horizons. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
-| **Fast Leaf Decay** | [![Modrinth][badge-modrinth]][link-fld] | Folhas somem rápido após cortar madeira. | --- | 🟢 |
+| **Fast Leaf Decay** | [![Modrinth][badge-modrinth]][link-fld] | Folhas somem rápido após cortar madeira. | - | 🟢 |
 | **VoxyServerSide** | [![Modrinth][badge-modrinth]][link-voxy] | Suporte server-side para o mod Voxy. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
 
 ### 🎨 Visual, Áudio e Social
@@ -79,13 +79,13 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
-| **CustomBiomeColors** | [![Modrinth][badge-modrinth]][link-biome] | Personaliza cores de biomas (água, grama). | --- | 🟢 |
+| **CustomBiomeColors** | [![Modrinth][badge-modrinth]][link-biome] | Personaliza cores de biomas (água, grama). | - | 🟢 |
 | **CustomDiscs SVC** | [![Modrinth][badge-modrinth]][link-customdiscs] | Discos de música customizados via SVC. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
-| **ImageFrame** | [![Modrinth][badge-modrinth]][link-imageframe] | Imagens em mapas e molduras. | --- | 🟢 |
-| **peyajCustomDisc** | [![Modrinth][badge-modrinth]][link-peyaj] | Discos de música customizados. | --- | 🟢 |
-| **SkCord** | [![SpigotMC][badge-spigot]][link-skcord] | Integração do Skript com Discord. | --- | 🟢 |
-| **SkinsRestorer** | [![Modrinth][badge-modrinth]][link-skins] | Restaura skins de jogadores. | --- | 🟢 |
-| **squaremap** | [![Modrinth][badge-modrinth]][link-squaremap] | Mapa dinâmico do mundo no navegador. | --- | 🟢 |
+| **ImageFrame** | [![Modrinth][badge-modrinth]][link-imageframe] | Imagens em mapas e molduras. | - | 🟢 |
+| **peyajCustomDisc** | [![Modrinth][badge-modrinth]][link-peyaj] | Discos de música customizados. | - | 🟢 |
+| **SkCord** | [![SpigotMC][badge-spigot]][link-skcord] | Integração do Skript com Discord. | - | 🟢 |
+| **SkinsRestorer** | [![Modrinth][badge-modrinth]][link-skins] | Restaura skins de jogadores. | - | 🟢 |
+| **squaremap** | [![Modrinth][badge-modrinth]][link-squaremap] | Mapa dinâmico do mundo no navegador. | - | 🟢 |
 | **Simple Voice Chat** | [![Modrinth][badge-modrinth]][link-svc] | Chat de voz no jogo. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
 
 ### 🔧 Bibliotecas, Scripts e Dependências
@@ -93,48 +93,42 @@ Para facilitar a sua vida, a tabela funciona da seguinte forma:
 
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
-| **BukkitOfUtils** | [![Modrinth][badge-modrinth]][link-bukkitutils] | Biblioteca de utilidades Bukkit. | --- | 🟢 |
-| **CommandAPI** | [![Modrinth][badge-modrinth]][link-commandapi] | API para comandos (1.13+). | --- | 🟢 |
-| **KotlinPlugins** | [![Modrinth][badge-modrinth]][link-kotlin] | Biblioteca para plugins em Kotlin. | --- | 🟢 |
-| **NightCore** | [![Modrinth][badge-modrinth]][link-nightcore] | Biblioteca base NightExpress. | --- | 🟢 |
-| **PacketEvents** | [![Modrinth][badge-modrinth]][link-packetevent] | Leitura/manipulação de pacotes de rede. | --- | 🟢 |
-| **PlaceholderAPI** | [![Modrinth][badge-modrinth]][link-papi] | Variáveis dinâmicas (`%placeholders%`). | --- | 🟢 |
-| **ProtocolLib** | [![SpigotMC][badge-spigot]][link-protocollib] | Manipulação de pacotes do protocolo. | --- | 🟢 |
-| **PuddingAPI** | [![Modrinth][badge-modrinth]][link-pudding] | API de suporte para dependentes. | --- | 🟢 |
-| **SkBee** | [![Modrinth][badge-modrinth]][link-skbee] | Addon Skript (NBT, scoreboards, etc). | --- | 🟢 |
-| **SCore** | [![Modrinth][badge-modrinth]][link-score] | Biblioteca núcleo Ssomar. | --- | 🟢 |
-| **Skript** | [![Modrinth][badge-modrinth]][link-skript] | Criação de mecânicas e comandos. | --- | 🟢 |
-| **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Addon do Skript para manipulação avançada de classes Java (Reflection). | --- | 🟢 |
-| **Vault** | [![Modrinth][badge-modrinth]][link-vault] | API base de integração para economia, permissões e chat. | --- | 🟢 |
+| **BukkitOfUtils** | [![Modrinth][badge-modrinth]][link-bukkitutils] | Biblioteca de utilidades Bukkit. | - | 🟢 |
+| **CommandAPI** | [![Modrinth][badge-modrinth]][link-commandapi] | API para comandos (1.13+). | - | 🟢 |
+| **KotlinPlugins** | [![Modrinth][badge-modrinth]][link-kotlin] | Biblioteca para plugins em Kotlin. | - | 🟢 |
+| **NightCore** | [![Modrinth][badge-modrinth]][link-nightcore] | Biblioteca base NightExpress. | - | 🟢 |
+| **PacketEvents** | [![Modrinth][badge-modrinth]][link-packetevent] | Leitura/manipulação de pacotes de rede. | - | 🟢 |
+| **PlaceholderAPI** | [![Modrinth][badge-modrinth]][link-papi] | Variáveis dinâmicas (`%placeholders%`). | - | 🟢 |
+| **ProtocolLib** | [![SpigotMC][badge-spigot]][link-protocollib] | Manipulação de pacotes do protocolo. | - | 🟢 |
+| **PuddingAPI** | [![Modrinth][badge-modrinth]][link-pudding] | API de suporte para dependentes. | - | 🟢 |
+| **SkBee** | [![Modrinth][badge-modrinth]][link-skbee] | Addon Skript (NBT, scoreboards, etc). | - | 🟢 |
+| **SCore** | [![Modrinth][badge-modrinth]][link-score] | Biblioteca núcleo Ssomar. | - | 🟢 |
+| **Skript** | [![Modrinth][badge-modrinth]][link-skript] | Criação de mecânicas e comandos. | - | 🟢 |
+| **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Addon do Skript para manipulação avançada de classes Java (Reflection). | - | 🟢 |
+| **Vault** | [![Modrinth][badge-modrinth]][link-vault] | API base de integração para economia, permissões e chat. | - | 🟢 |
 
 ---
 
-## 🛠️ Como funciona a gestão de Plugins
+<details>
+<summary><b>🛠️ Instruções, Gestão e Regras (Clique para expandir)</b></summary>
+<br>
 
+### 🛠️ Como funciona a gestão de Plugins
 Diferente dos áudios e packs, os arquivos `.jar` dos plugins **não ficam hospedados diretamente** neste repositório por questões de tamanho e gestão (um pouco de QoL também).
-
 1. **Referência central:** Este catálogo serve para a equipe saber exatamente o que está rodando no servidor e onde baixar a versão atualizada.
 2. **Configurações (Opcional):** Caso algum plugin tenha arquivos `.yml` ou traduções customizadas importantes para backup, eles ficarão organizados em subpastas com o nome exato do plugin.
 
----
-
-## 📝 Como adicionar um novo plugin ao catálogo
-
+### 📝 Como adicionar um novo plugin ao catálogo
 Se você for um membro da administração e instalar um plugin novo no servidor, siga estes passos:
-
 1. **Escolha a subcategoria** que mais combina com a função principal do plugin.
 2. **Adicione uma nova linha** na tabela correspondente (em ordem alfabética).
 3. **Preencha a coluna "Link"** usando o sistema de associação (veja o guia abaixo).
-4. **Preencha a coluna "Cliente"**: Use o selo [![Cliente][badge-cliente]][link-generico] se o plugin for opcional para client-side, ou `---` se for 100% server-side.
+4. **Preencha a coluna "Cliente"**: Use o selo [![Cliente][badge-cliente]][link-generico] se o plugin for opcional para client-side, ou `-` se for 100% server-side.
 5. **Defina o status:** Use 🟢 (Ativo), 🟡 (Testando) ou 🔴 (Desativado).
 6. **Faça o commit** das alterações.
 
----
-
 ### 🔍 Prioridade de Fontes para Plugins
-
 Ao buscar ou atualizar plugins para o servidor, siga esta ordem de prioridade para garantir a segurança, compatibilidade e facilidade de atualização:
-
 1. **Modrinth** — *Preferencial: moderno, seguro e fácil de rastrear versões.*
 2. **Hangar (PaperMC)** — *Oficial do Paper, alta confiabilidade.*
 3. **GitHub Releases** — *Direto da fonte; ótimo para hotfixes e builds recentes.*
@@ -144,24 +138,18 @@ Ao buscar ou atualizar plugins para o servidor, siga esta ordem de prioridade pa
 
 > ⚠️ **Regra de segurança:** NUNCA baixe `.jar` de fóruns aleatórios, vídeos do YouTube ou links reupados por terceiros.
 
----
-
-## 🔗 Como preencher os links (Sistema de Associação)
-
+### 🔗 Como preencher os links (Sistema de Associação)
 Para manter a tabela bonita e facilitar futuras manutenções, **não colocamos a URL gigante direto na tabela**. Nós usamos um sistema de atalhos (Links de Associação). 
 Para colocar o link de um plugin novo ou atualizar um existente:
-
-1. **Na tabela principal:** Coloque o selo da plataforma onde ele está hospedado, apontando para o nome do link. Exemplo:
-   `[![Modrinth][badge-modrinth]][link-coreprotect]`.
-   
+1. **Na tabela principal:** Coloque o selo da plataforma onde ele está hospedado, apontando para o nome do link. Exemplo: `[![Modrinth][badge-modrinth]][link-coreprotect]`.
 2. **No final do arquivo:** Role até a seção `DEFINIÇÕES DE SELOS E LINKS` e encontre (ou crie) o nome correspondente (ex: `[link-coreprotect]`).
-
-3. **Cole a URL:** Adicione a URL real logo após os dois pontos e um espaço. Ficando assim:
-   `[link-coreprotect]: https://www.spigotmc.org/resources/coreprotect.8631/`
+3. **Cole a URL:** Adicione a URL real logo após os dois pontos e um espaço. Ficando assim: `[link-coreprotect]: https://www.spigotmc.org/resources/coreprotect.8631/`
 
 > 💡 **Por que fazer assim?** Se o site do plugin mudar de endereço no futuro, você só precisa alterar a URL nessa listinha do final, e a tabela inteira se atualiza sozinha. Se você colar a URL direto na tabela, terá que caçar e alterar um por um.
 > 
 > ⚠️ **OBS.:** O link oficial DEVE sempre direcionar para a página PRINCIPAL (Overview) do plugin, nunca para um arquivo .jar ou aba de versões específicas. Motivo: evitar possíveis quebras de links.
+
+</details>
 
 ---
 
@@ -193,7 +181,7 @@ Para colocar o link de um plugin novo ou atualizar um existente:
   ⚠️ COLE AS URLS REAIS AQUI EMBAIXO!
   Exemplo: [link-svc]: https://modrinth.com/plugin/simple-voice-chat
 
-  📝 PARA USAR NA TABELA, SIGA O MODELO ABAIXO!!
+  📝 PARA USAR NA TABELA, SIGA O EXEMPLO!!
   Exemplo: [![Modrinth][badge-modrinth]][link-svc]
 
   🖍️ MODELO PARA USAR NA TABELA (basta copiar e trocar as partes em MAIÚSCULO):
@@ -203,7 +191,9 @@ Para colocar o link de um plugin novo ou atualizar um existente:
   [![MODELO][badge-MODELO]][link-generico]
 -->
 
-<!-- Administração e Proteção -->
+<!-- ========================================== -->
+<!--           ADMINISTRACAO E PROTECAO         -->
+<!-- ========================================== -->
 [link-autoupdate]: https://modrinth.com/plugin/autoupdateplugin
 [link-coreprotect]: https://modrinth.com/plugin/coreprotect
 [link-fawe]: https://modrinth.com/plugin/fastasyncworldedit
@@ -216,7 +206,9 @@ Para colocar o link de um plugin novo ou atualizar um existente:
 [link-viaversion]: https://modrinth.com/plugin/viaversion
 [link-worldguard]: https://modrinth.com/plugin/worldguard
 
-<!-- Mecanica e Gameplay -->
+<!-- ========================================== -->
+<!--             MECANICAS E GAMEPLAY           -->
+<!-- ========================================== -->
 [link-anvil]: https://modrinth.com/plugin/anvilunlocker
 [link-axgraves]: https://modrinth.com/plugin/axgraves
 [link-clickmobs]: https://www.curseforge.com/minecraft/mc-mods/clickmobs
@@ -238,12 +230,16 @@ Para colocar o link de um plugin novo ou atualizar um existente:
 [link-trashcan]: https://modrinth.com/plugin/spaerys-bins
 [link-waystone]: https://modrinth.com/plugin/waystone-warps
 
-<!-- Otimização e Performance -->
+<!-- ========================================== -->
+<!--           OTIMIZACAO E PERFORMANCE         -->
+<!-- ========================================== -->
 [link-dh]: https://modrinth.com/plugin/distant-horizons-support
 [link-fld]: https://modrinth.com/plugin/fast-leaf-decay
 [link-voxy]: https://modrinth.com/plugin/voxy-server-side
 
-<!-- Visual, Audio, Social -->
+<!-- ========================================== -->
+<!--           VISUAL - AUDIO - SOCIAL          -->
+<!-- ========================================== -->
 [link-biome]: https://modrinth.com/plugin/custombiomecolors_continue
 [link-customdiscs]: https://modrinth.com/plugin/customdiscs-svc
 [link-imageframe]: https://modrinth.com/plugin/imageframe
@@ -253,7 +249,9 @@ Para colocar o link de um plugin novo ou atualizar um existente:
 [link-squaremap]: https://modrinth.com/plugin/squaremap
 [link-svc]: https://modrinth.com/plugin/simple-voice-chat
 
-<!-- Bibliotecas, Scripts e Dependências -->
+<!-- ========================================== -->
+<!--    BIBLIOTECAS - SCRIPTS - DEPENDENCIAS    -->
+<!-- ========================================== -->
 [link-bukkitutils]: https://modrinth.com/plugin/bukkitofutils
 [link-commandapi]: https://modrinth.com/plugin/commandapi
 [link-kotlin]: https://modrinth.com/plugin/kotlinplugins
