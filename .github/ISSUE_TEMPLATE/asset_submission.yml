@@ -41,7 +41,7 @@ body:
       description: "Onde este arquivo deve ficar no repositório?"
       placeholder: "Ex.: ResourcePack/balinha20/assets/minecraft/textures/block"
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: link_ou_anexo
@@ -56,14 +56,16 @@ body:
     id: autor
     attributes:
       label: "Autor / Créditos"
-      description: "Quem criou este asset? (Se for você, deixe em branco)"
+      description: "Quem criou este asset?"
       placeholder: "Ex.: Ainysecs"
+    validations:
+      required: true
 
   - type: checkboxes
     id: checklist_admin
     attributes:
       label: "✅ Checklist do Administrador"
-      description: "Confirme as etapas antes de fechar esta issue."
+      description: "Confirme antes de registrar o envio para que um colaborador possa processar e publicar."
       options:
         - label: "Declaro que o arquivo/link está disponível e os dados (tipo, destino e autoria) estão corretos para revisão."
           required: true
