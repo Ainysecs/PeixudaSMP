@@ -1,7 +1,7 @@
 name: "⚖️ Direitos Autorais"
 description: "Solicite a remoção de uma obra de terceiros ou a adição de créditos."
 title: "[Legal]: "
-labels: ["legal", "triage"]
+labels: ["legal", "triagem"]
 body:
   - type: markdown
     attributes:
