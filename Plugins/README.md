@@ -10,7 +10,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**. — *📅 Ú
 <a id="indice"></a>
 ## 📑 Índice
 
-- [🛡️ Administração e Proteção](#-administração-e-proteção)
+- [🛡️ Administração e Proteção](#%EF%B8%8F-administração-e-proteção)
 - [⚙️ Mecânicas e Gameplay](#️-mecânicas-e-gameplay)
 - [⚡ Otimização e Performance](#-otimização-e-performance)
 - [🎨 Visual, Áudio e Social](#-visual-áudio-e-social)
