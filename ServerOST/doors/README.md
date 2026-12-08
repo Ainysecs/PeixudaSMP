@@ -34,11 +34,9 @@ Faixas referentes ao jogo **Doors** utilizados no **PeixudaSMP+**.
   </a>
 </div>
 
-> 📦 **Para baixar os arquivos originais, acesse a página de [Releases](https://github.com/Ainysecs/PeixudaSMP/releases).**
-
 ---
 
 ## 📌 Regras e Direitos
-As instruções de uso no Resource Pack, como adicionar novas faixas e o aviso de direitos autorais aplicam-se de forma geral ao catálogo e ficam centralizadas no [README principal da OST](..).
+As instruções de uso no Resource Pack, como adicionar novas faixas e o aviso de direitos autorais aplicam-se de forma geral ao catálogo e ficam centralizadas no [README principal da OST](..). O conteúdo é baixado nas Releases.
 
 [![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
