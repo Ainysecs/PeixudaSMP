@@ -44,7 +44,7 @@ Repositório central de recursos, catálogos e documentação do **PeixudaSMP+**
 * **Repositório, guias e catálogos:** Clone o projeto pelo terminal para ter a estrutura e a documentação local (arquivos `.jar` de plugins não ficam hospedados aqui):
 
 ```bash
-git clone [https://github.com/Ainysecs/PeixudaSMP.git](https://github.com/Ainysecs/PeixudaSMP.git)
+git clone https://github.com/Ainysecs/PeixudaSMP.git
 ```
 
 > 💡 **Dica:** Para pegar apenas um arquivo específico pelo navegador, abra o arquivo no GitHub, clique em `...` no canto superior direito e escolha **Download**.
