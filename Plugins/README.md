@@ -3,19 +3,25 @@
 
 [![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](..)
 
-Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
+Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**. — *📅 Última atualização deste catálogo: **08/12/2026**.*
 
 ---
 
-### 📖 Como ler este catálogo (Legenda)
+<a id="indice"></a>
+## 📑 Índice
 
-* **🔗 Link:** Direciona para a página oficial de download (Modrinth, Hangar, Spigot, CurseForge, GitHub ou Site Oficial). Basta clicar em cima do ícone.
+- [🛡️ Administração e Proteção](#-administração-e-proteção)
+- [⚙️ Mecânicas e Gameplay](#️-mecânicas-e-gameplay)
+- [⚡ Otimização e Performance](#-otimização-e-performance)
+- [🎨 Visual, Áudio e Social](#-visual-áudio-e-social)
+- [🔧 Bibliotecas, Scripts e Dependências](#-bibliotecas-scripts-e-dependências)
 
-* **💻 Cliente:** Se estiver marcado com [![Cliente][badge-cliente]][link-generico], significa que o recurso possui um mod **OPCIONAL** que o jogador pode instalar no próprio Minecraft para melhorar a experiência (ex: chat de voz, discos customizados). Se estiver **`-`**, o plugin roda 100% no servidor e o jogador não precisa baixar nada.
-
-* **🟢 Status:** Indica se o plugin está Ativo (🟢), em Teste (🟡) ou Desativado (🔴) no servidor.
-
-> 💡 **Dica de Navegação:** Use o ícone de lista (índice) no canto superior direito do GitHub para pular direto para a categoria desejada.
+| Símbolo | Significado |
+| :---: | :--- |
+| 🟢 · 🟡 · 🔴 | Ativo · Em teste · Desativado |
+| [![Cliente][badge-cliente]][link-generico] | Mod **opcional** para o jogador (ex.: chat de voz) |
+| `-` | 100% server-side — nada a baixar |
+| 🔗 Link | Página oficial (Modrinth, Hangar, Spigot, CurseForge, GitHub, site) |
 
 ---
 
@@ -38,6 +44,11 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **ViaBackwards** | [![Modrinth][badge-modrinth]][link-viabackwards] | Conexão de versões antigas do MC. | - | 🟢 |
 | **ViaVersion** | [![Modrinth][badge-modrinth]][link-viaversion] | Conexão de versões novas do MC. | - | 🟢 |
 | **WorldGuard** | [![Modrinth][badge-modrinth]][link-worldguard] | Proteção de áreas e regiões. | - | 🟢 |
+<div align="left">
+  <a href="#indice">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
+  </a>
+</div>
 
 ### ⚙️ Mecânicas e Gameplay
 *Alterações na jogabilidade, sistemas customizados, teleporte, utilidades e progressão.*
@@ -64,6 +75,11 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **TradeCycle** | [![Modrinth][badge-modrinth]][link-trade] | Cicla ofertas de aldeões sem quebrar a bancada. | - | 🟢 |
 | **Trashcan** | [![Modrinth][badge-modrinth]][link-trashcan] | Adiciona uma lixeira (baú renomeado). | - | 🟢 |
 | **WaystoneWarps** | [![Modrinth][badge-modrinth]][link-waystone] | Pedras de teleporte (waystones). | - | 🟢 |
+<div align="left">
+  <a href="#indice">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
+  </a>
+</div>
 
 ### ⚡ Otimização e Performance
 *Plugins focados em manter o TPS estável e otimizar processos do mundo.*
@@ -73,6 +89,11 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **DHSupport** | [![Modrinth][badge-modrinth]][link-dh] | Suporte para o mod Distant Horizons. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
 | **Fast Leaf Decay** | [![Modrinth][badge-modrinth]][link-fld] | Folhas somem rápido após cortar madeira. | - | 🟢 |
 | **VoxyServerSide** | [![Modrinth][badge-modrinth]][link-voxy] | Suporte para o mod Voxy. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
+<div align="left">
+  <a href="#indice">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
+  </a>
+</div>
 
 ### 🎨 Visual, Áudio e Social
 *Skins, mapas web, quadros customizados, integração com Discord e chat de voz.*
@@ -87,6 +108,11 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **SkinsRestorer** | [![Modrinth][badge-modrinth]][link-skins] | Restaura skins de jogadores. | - | 🟢 |
 | **squaremap** | [![Modrinth][badge-modrinth]][link-squaremap] | Mapa dinâmico do mundo no navegador. | - | 🟢 |
 | **Simple Voice Chat** | [![Modrinth][badge-modrinth]][link-svc] | Chat de voz no jogo. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
+<div align="left">
+  <a href="#indice">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
+  </a>
+</div>
 
 ### 🔧 Bibliotecas, Scripts e Dependências
 *Motores de script e bibliotecas base exigidas para que outros plugins funcionem (APIs).*
@@ -106,6 +132,11 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **Skript** | [![Modrinth][badge-modrinth]][link-skript] | Criação de mecânicas e comandos. | - | 🟢 |
 | **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Manipulação avançada de classes Java (Reflection). | - | 🟢 |
 | **Vault** | [![Modrinth][badge-modrinth]][link-vault] | API base de integração para economia, permissões e chat. | - | 🟢 |
+<div align="left">
+  <a href="#indice">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
+  </a>
+</div>
 
 ---
 
