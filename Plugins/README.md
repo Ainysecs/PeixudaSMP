@@ -104,7 +104,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **SkBee** | [![Modrinth][badge-modrinth]][link-skbee] | Addon Skript (NBT, scoreboards, etc). | - | 🟢 |
 | **SCore** | [![Modrinth][badge-modrinth]][link-score] | Biblioteca núcleo Ssomar. | - | 🟢 |
 | **Skript** | [![Modrinth][badge-modrinth]][link-skript] | Criação de mecânicas e comandos. | - | 🟢 |
-| **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Addon do Skript para manipulação avançada de classes Java (Reflection). | - | 🟢 |
+| **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Manipulação avançada de classes Java (Reflection). | - | 🟢 |
 | **Vault** | [![Modrinth][badge-modrinth]][link-vault] | API base de integração para economia, permissões e chat. | - | 🟢 |
 
 ---
