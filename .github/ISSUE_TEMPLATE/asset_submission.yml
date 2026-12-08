@@ -38,7 +38,7 @@ body:
     id: destino
     attributes:
       label: "Diretório de Destino"
-      description: "Onde este arquivo deve ficar no repositório?"
+      description: "Opcional. Onde este arquivo deve ficar no repositório?"
       placeholder: "Ex.: ResourcePack/balinha20/assets/minecraft/textures/block"
     validations:
       required: false
