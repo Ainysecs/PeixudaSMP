@@ -1,4 +1,4 @@
-name: Size Blocker
+name: Size Warning
 
 on:
   push:
