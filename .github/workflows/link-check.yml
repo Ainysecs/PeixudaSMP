@@ -1,0 +1,28 @@
+name: Verificador de Links
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * *'
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar os arquivos do repositório
+        uses: actions/checkout@v6
+
+      - name: Checar links nos arquivos Markdown
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --scheme https --scheme http --root-dir . './**/*.md'
+          fail: true
+
+      - name: Notificar Discord se houver links quebrados
+        if: failure()
+        run: |
+          MENSAGEM="🚨 **Links Quebrados Detectados!**\nO link-check encontrou problemas no repositório.\n\n[Clique aqui para ver o relatório completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+          curl -H "Content-Type: application/json" \
+               -d "{\"content\": \"$MENSAGEM\"}" \
+               ${{ secrets.DISCORD_WEBHOOK_URL }}
