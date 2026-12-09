@@ -56,7 +56,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | :--- | :---: | :--- | :---: | :---: |
 | **AnvilUnlocker** | [![Modrinth][badge-modrinth]][link-anvil] | Remove o limite de custo da bigorna. | - | 🟢 |
 | **AxGraves** | [![Modrinth][badge-modrinth]][link-axgraves] | Cria túmulos com itens ao morrer. | - | 🟢 |
-| **ClickMobs** | [![CurseForge][badge-curse]][link-clickmobs] | Transporte de mobs clicando neles. | - | 🟢 |
+| **ClickMobs** | [![Modrinth][badge-modrinth]][link-clickmobs] | Transporte de mobs clicando neles. | - | 🟢 |
 | **CuringTome** | [![Modrinth][badge-modrinth]][link-curingtome] | Facilita o processo de cura de aldeões para obter descontos. | - | 🟢 |
 | **DoubleDoors** | [![Modrinth][badge-modrinth]][link-doubledoors] | Abre portas duplas simultaneamente. | - | 🟢 |
 | **Elevator** | [![Modrinth][badge-modrinth]][link-elevator] | Elevadores funcionais com blocos. | - | 🟢 |
@@ -241,7 +241,7 @@ Para colocar o link de um plugin novo ou atualizar um existente:
 <!-- ========================================== -->
 [link-anvil]: https://modrinth.com/plugin/anvilunlocker
 [link-axgraves]: https://modrinth.com/plugin/axgraves
-[link-clickmobs]: https://www.curseforge.com/minecraft/mc-mods/clickmobs
+[link-clickmobs]: https://modrinth.com/plugin/clickmobs
 [link-curingtome]: https://modrinth.com/plugin/curing-tome
 [link-doubledoors]: https://modrinth.com/plugin/double-doors-server
 [link-elevator]: https://modrinth.com/plugin/blockelevator
