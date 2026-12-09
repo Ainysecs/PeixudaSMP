@@ -8,7 +8,7 @@ Repositório central de recursos, catálogos e documentação do **PeixudaSMP+**
 
 ---
 
-## 🎲 Estrutura do Repositório
+## ❤️ Estrutura do Repositório
 
 | Diretório | Conteúdo | Status |
 | :--- | :--- | :---: |
@@ -21,7 +21,7 @@ Repositório central de recursos, catálogos e documentação do **PeixudaSMP+**
 ---
 
 <details>
-<summary><b>🧠 Guia Rápido: DataPack vs ResourcePack (Clique para expandir)</b></summary>
+<summary><b>★ Guia Rápido: DataPack vs ResourcePack (Clique para expandir)</b></summary>
 <br>
 
 ### ⚙️ DataPack
@@ -38,7 +38,7 @@ Repositório central de recursos, catálogos e documentação do **PeixudaSMP+**
 
 ---
 
-## 🛠️ Como baixar os arquivos
+## 📂 Como baixar os arquivos
 
 * **Pacotes de áudio e releases (`.zip`):** Baixe diretamente na página de [Releases][link-releases].
 * **Repositório, guias e catálogos:** Clone o projeto pelo terminal para ter a estrutura e a documentação local (arquivos `.jar` de plugins não ficam hospedados aqui):
@@ -47,13 +47,14 @@ Repositório central de recursos, catálogos e documentação do **PeixudaSMP+**
 git clone https://github.com/Ainysecs/PeixudaSMP.git
 ```
 
-> 💡 **Dica:** Para pegar apenas um arquivo específico pelo navegador, abra o arquivo no GitHub, clique em `...` no canto superior direito e escolha **Download**.
+> ⓘ **Dica:** Para pegar apenas um arquivo específico pelo navegador, abra o arquivo no GitHub, clique em `...` no canto superior direito e escolha **Download**.
 
 ---
 
-## 💬 Comunidade e Suporte
+## 🌐 Comunidade, Suporte e Créditos
 
 Precisa de ajuda com os pacotes, quer enviar uma sugestão ou relatar um problema? Abra um Issue usando o template adequado.
+Além disso, veja quem fez as trilhas, sons e ferramentas usadas no servidor em [CREDITS.md](CREDITS.md).
 
 ---
 
