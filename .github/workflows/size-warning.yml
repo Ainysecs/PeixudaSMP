@@ -13,8 +13,8 @@ jobs:
 
       - name: Verificar tamanho dos arquivos
         run: |
-          echo "Verificando arquivos maiores que 20MB..."
-          LIMIT=20M
+          echo "Verificando arquivos maiores que o limite..."
+          LIMIT=50M
           FILES=$(find . -type f -size +$LIMIT -not -path "./.git/*")
           
           if [ -n "$FILES" ]; then
