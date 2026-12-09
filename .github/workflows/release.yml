@@ -1,32 +1,55 @@
-name: Auto Release
+name: Lançar Release
 
 on:
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch:
     inputs:
-      tag:
-        description: 'Formato: vX.X-mcX.X (exemplo: v1.0-mc26.3)'
+      versao:
+        description: 'Digite a versão do pacote'
         required: true
-        type: string
+        default: 'vX.X-mcXX.X'
 
 permissions:
   contents: write
 
 jobs:
-  create_release:
-    name: Criar Release Automática
+  build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout do código
-        uses: actions/checkout@v4
+      - name: Baixar os arquivos do repositório
+        uses: actions/checkout@v6
 
-      - name: Gerar a Release
-        uses: softprops/action-gh-release@v2
+      - name: Zipar dinamicamente todos os Datapacks e ResourcePacks
+        run: |
+          if [ -d "DataPack" ]; then
+            for dir in DataPack/*/; do
+              if [ -n "$(ls -A "$dir")" ]; then
+                nome_pack=$(basename "$dir")
+                (cd "$dir" && zip -r "../../DataPack_${nome_pack}.zip" .)
+                echo "Criado: DataPack_${nome_pack}.zip"
+              fi
+            done
+          fi
+
+          if [ -d "ResourcePack" ]; then
+            for dir in ResourcePack/*/; do
+              if [ -n "$(ls -A "$dir")" ]; then
+                nome_pack=$(basename "$dir")
+                (cd "$dir" && zip -r "../../ResourcePack_${nome_pack}.zip" .)
+                echo "Criado: ResourcePack_${nome_pack}.zip"
+              fi
+            done
+          fi
+
+      - name: Publicar a Release
+        uses: softprops/action-gh-release@v3
         with:
-          tag_name: ${{ github.event.inputs.tag || github.ref_name }}
-          generate_release_notes: true
+          tag_name: ${{ inputs.versao }}
+          name: Release ${{ inputs.versao }}
           draft: true
-          prerelease: false
+          body: |
+            Nova atualização do PeixudaSMP+.
+            
+            **Packs inclusos nesta versão:**
+            Verifique os arquivos anexados abaixo.
+          files: |
+            *.zip
