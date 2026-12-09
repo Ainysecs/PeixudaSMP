@@ -1,4 +1,4 @@
-# Créditos — PeixudaSMP+
+# © Créditos — PeixudaSMP+
 
 [![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](.)
 
