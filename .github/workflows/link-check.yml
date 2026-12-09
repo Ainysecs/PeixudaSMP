@@ -3,7 +3,7 @@ name: Link Check
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 9 * * *'
+    - cron: '38 8 * * *'
 
 jobs:
   check-links:
