@@ -29,7 +29,7 @@ jobs:
       - name: Notificar Discord sobre arquivo pesado
         if: failure()
         run: |
-          MENSAGEM="⚠️ **Alerta!**\nAlguém acabou de fazer um push com arquivos maiores que 20MB.\n\n[Clique aqui para ver o log completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+          MENSAGEM="⚠️ **Alerta!**\nAlguém acabou de fazer um push com arquivos maiores que o limite estabelecido.\n\n[Clique aqui para ver o log completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
           curl -H "Content-Type: application/json" \
                -d "{\"content\": \"$MENSAGEM\"}" \
                ${{ secrets.DISCORD_WEBHOOK_URL }}
