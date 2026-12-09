@@ -1,0 +1,35 @@
+name: Size Blocker
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  check-size:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar os arquivos do repositório
+        uses: actions/checkout@v6
+
+      - name: Verificar tamanho dos arquivos
+        run: |
+          echo "Verificando arquivos maiores que 20MB..."
+          LIMIT=20M
+          FILES=$(find . -type f -size +$LIMIT -not -path "./.git/*")
+          
+          if [ -n "$FILES" ]; then
+            echo "❌ Arquivos muito grandes detectados:"
+            echo "$FILES"
+            echo "Lembre-se: Áudios e .jar pesados devem ser upados manualmente na Release, não no repositório."
+            exit 1
+          else
+            echo "✅ Nenhum arquivo pesado encontrado."
+          fi
+
+      - name: Notificar Discord sobre arquivo pesado
+        if: failure()
+        run: |
+          MENSAGEM="⚠️ **Alerta!**\nAlguém acabou de fazer um push com arquivos maiores que 20MB.\n\n[Clique aqui para ver o log completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+          curl -H "Content-Type: application/json" \
+               -d "{\"content\": \"$MENSAGEM\"}" \
+               ${{ secrets.DISCORD_WEBHOOK_URL }}
