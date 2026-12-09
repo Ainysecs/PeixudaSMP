@@ -1,4 +1,4 @@
-name: Verificador de Links
+name: Link Check
 
 on:
   workflow_dispatch:
@@ -16,7 +16,14 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --scheme https --scheme http --root-dir . './**/*.md'
+          args: >
+            --verbose 
+            --no-progress 
+            --scheme https 
+            --scheme http 
+            --root-dir . 
+            --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" 
+            './**/*.md'
           fail: true
 
       - name: Notificar Discord se houver links quebrados
