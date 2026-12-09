@@ -19,4 +19,4 @@ Autores dos sons, trilhas e plugins utilizados no PeixudaSMP+
 
 ---
 
-> ⚠️ **Direitos Autorais:** Se você é o autor de algum conteúdo utilizado no servidor e deseja solicitar ajustes nos créditos ou a remoção do material, abra uma [Issue](https://github.com/Ainysecs/PeixudaSMP/issues).
+> ⓘ **Direitos Autorais:** Se você é o autor de algum conteúdo utilizado no servidor e deseja solicitar ajustes nos créditos ou a remoção do material, abra uma [Issue](https://github.com/Ainysecs/PeixudaSMP/issues).
