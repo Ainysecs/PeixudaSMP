@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Baixar Arquivos
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Checar Links
         id: lychee
@@ -23,13 +23,25 @@ jobs:
             --scheme http 
             --root-dir . 
             --user-agent "curl/8.7.1" 
+            --max-retries 3
+            --timeout 20
+            --retry-wait-time 10
             './**/*.md'
           fail: true
 
-      - name: Notificar Discord se houver links quebrados
+      - name: Notificar Discord
         if: failure()
         run: |
-          MENSAGEM="## 🚨 Links Quebrados Detectados!\nO link-check encontrou problemas no repositório.\n\n[Clique aqui para ver o relatório completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+          MENSAGEM=$(cat <<EOF
+          ## 🚨 Links Quebrados Detectados!
+          O link-check encontrou problemas no repositório.
+
+          [Clique aqui para ver o relatório completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})
+          EOF
+          )
+
+          PAYLOAD=$(jq -n --arg msg "$MENSAGEM" '{content: $msg}')
+
           curl -H "Content-Type: application/json" \
-               -d "{\"content\": \"$MENSAGEM\"}" \
-               ${{ secrets.DISCORD_WEBHOOK_URL }}
+               -d "$PAYLOAD" \
+               "${{ secrets.DISCORD_WEBHOOK_URL }}"
