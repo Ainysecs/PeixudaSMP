@@ -9,10 +9,10 @@ jobs:
   check-links:
     runs-on: ubuntu-latest
     steps:
-      - name: Baixar os arquivos do repositório
+      - name: Baixar Arquivos
         uses: actions/checkout@v6
 
-      - name: Checar links nos arquivos Markdown
+      - name: Checar Links
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
@@ -22,15 +22,14 @@ jobs:
             --scheme https 
             --scheme http 
             --root-dir . 
-            --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" 
-            --exclude '^https://(www\.)?curseforge\.com/'
+            --user-agent "curl/8.7.1" 
             './**/*.md'
           fail: true
 
       - name: Notificar Discord se houver links quebrados
         if: failure()
         run: |
-          MENSAGEM="🚨 **Links Quebrados Detectados!**\nO link-check encontrou problemas no repositório.\n\n[Clique aqui para ver o relatório completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+          MENSAGEM="## 🚨 Links Quebrados Detectados!\nO link-check encontrou problemas no repositório.\n\n[Clique aqui para ver o relatório completo](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
           curl -H "Content-Type: application/json" \
                -d "{\"content\": \"$MENSAGEM\"}" \
                ${{ secrets.DISCORD_WEBHOOK_URL }}
