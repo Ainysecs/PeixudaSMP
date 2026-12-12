@@ -27,6 +27,7 @@ jobs:
             --timeout 20
             --retry-wait-time 10
             --exclude 'https?://([a-z0-9-]+\.)*spigotmc\.org(/.*)?'
+            --exclude 'https?://([a-z0-9-]+\.)*curseforge\.com(/.*)?'
             './**/*.md'
           fail: true
 
