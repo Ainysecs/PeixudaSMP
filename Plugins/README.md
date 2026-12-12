@@ -143,7 +143,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 <summary><b>💡 Para a Equipe (Clique para expandir)</b></summary>
 <br
 
-> * Antes de buscar ou atualizar plugins, leia as **[Regras e Prioridades (Specs)](../Docs/specs/Plugins.md)**.
+> * Antes de buscar ou atualizar plugins, leia as **[Regras e Prioridades (Specs)](../Docs/specs/plugins.md)**.
 > * Vai adicionar um plugin novo na tabela? Siga o **[Guia de Adição de Plugins](../Docs/guias/adicionar_plugin.md)**.
 
 </details>
