@@ -110,6 +110,8 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
+| **BetterModel** | [![Modrinth][badge-modrinth]][link-bettermodel] | Modelos 3D modernos para Java Edition | - | 🟢 |
+| **Canvas** | [![GitHub][badge-github]][link-canvas] | Interface personalizada da Java Edition (dialogos) | - | 🟢 |
 | **CustomBiomeColors** | [![Modrinth][badge-modrinth]][link-biome] | Personaliza cores de biomas (água, grama). | - | 🟢 |
 | **CustomDiscs SVC** | [![Modrinth][badge-modrinth]][link-customdiscs] | Discos de música customizados via SVC. | - | 🟢 |
 | **ImageFrame** | [![Modrinth][badge-modrinth]][link-imageframe] | Imagens em mapas e molduras. | - | 🟢 |
@@ -142,6 +144,9 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **Skript** | [![Modrinth][badge-modrinth]][link-skript] | Criação de mecânicas e comandos. | - | 🟢 |
 | **skript-reflect** | [![GitHub][badge-github]][link-skreflect] | Manipulação avançada de classes Java (Reflection). | - | 🟢 |
 | **Vault** | [![Modrinth][badge-modrinth]][link-vault] | API base de integração para economia, permissões e chat. | - | 🟢 |
+
+> OBS.: Alguns plugins (3) não foram listados pois são do próprio servidor, não algo público.
+
 <div align="left">
   <a href="#indice">
     <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F_Voltar_ao_%C3%8Dndice-2b3137?style=for-the-badge" alt="Voltar ao Índice" />
@@ -186,6 +191,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 <!-- 
   ⚠️ COLE AS URLS REAIS AQUI EMBAIXO!
   Exemplo: [link-svc]: https://modrinth.com/plugin/simple-voice-chat
+     [link-MODELO]: <url>
 
   📝 PARA USAR NA TABELA, SIGA O EXEMPLO!!
   Exemplo: [![Modrinth][badge-modrinth]][link-svc]
@@ -252,6 +258,8 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 <!-- ========================================== -->
 <!--           VISUAL - AUDIO - SOCIAL          -->
 <!-- ========================================== -->
+[link-bettermodel]: https://modrinth.com/plugin/bettermodel
+[link-canvas]: https://github.com/Chubbyduck1/Canvas
 [link-biome]: https://modrinth.com/plugin/custombiomecolors_continue
 [link-customdiscs]: https://modrinth.com/plugin/customdiscs-svc
 [link-imageframe]: https://modrinth.com/plugin/imageframe
