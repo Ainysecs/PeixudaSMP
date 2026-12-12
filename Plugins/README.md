@@ -168,7 +168,7 @@ Ao buscar ou atualizar plugins para o servidor, siga esta ordem de prioridade pa
 
 > ⚠️ **Regra de segurança:** NUNCA baixe `.jar` de fóruns aleatórios, vídeos do YouTube ou links reupados por terceiros.
 
-> ⛔ **ATENÇÃO:** EVITE utilizar o CurseForge como fonte, o workflow `link-check.yml` não consegue verificar ele.
+> ⛔ **ATENÇÃO:** EVITE utilizar o CurseForge e SpigotMC como fontes, o workflow `link-check.yml` não consegue verificar eles.
 
 ### 🔗 Como preencher os links (Sistema de Associação)
 Para manter a tabela bonita e facilitar futuras manutenções, **não colocamos a URL gigante direto na tabela**. Nós usamos um sistema de atalhos (Links de Associação). 
