@@ -26,7 +26,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 > [!IMPORTANT]
 > **✨ Melhore sua experiência no servidor! (Mods Client-Side)**
 > 
-> O PeixudaSMP+ é 100% jogável apenas com o Minecraft padrão. No entanto, se você quiser desbloquear recursos extras (como se comunicar por voz e ter uma visão de renderização muito mais distante), instale estes mods no seu launcher:
+> O PeixudaSMP+ é 100% jogável apenas com o Minecraft padrão. No entanto, se você quiser desbloquear recursos extras, instale estes mods no seu launcher:
 > 
 > * 🎙️ **[Simple Voice Chat][link-svc]** - Chat de voz no jogo.
 > * 🌄 **[DHSupport][link-dh]** - Suporte ao mod Distant Horizons.
