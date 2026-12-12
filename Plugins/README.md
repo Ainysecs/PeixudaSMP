@@ -23,6 +23,18 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | `-` | 100% server-side — nada a baixar |
 | 🔗 Link | Página oficial (Modrinth, Hangar, Spigot, CurseForge, GitHub, site) |
 
+> [!IMPORTANT]
+> **✨ Melhore sua experiência no servidor! (Mods Client-Side)**
+> 
+> O PeixudaSMP+ é 100% jogável apenas com o Minecraft padrão. No entanto, se você quiser desbloquear recursos extras (como se comunicar por voz e ter uma visão de renderização muito mais distante), instale estes mods no seu launcher:
+> 
+> * 🎙️ **[Simple Voice Chat][link-svc]** - Chat de voz no jogo.
+> * 💿 **[CustomDiscs SVC][link-customdiscs]** - Discos de música customizados.
+> * 🌄 **[DHSupport][link-dh]** - Suporte ao mod Distant Horizons.
+> * 🌄 **[VoxyServerSide][link-voxy]** - Suporte ao mod Voxy.
+> * 📝 **[Litematica][link-litematica]** - Mod de schematics, auxiliando em construções.
+> * 📝 **[Forgematica][link-forgematica]** - Porte não-oficial do Litematica para Forge e NeoForge.
+
 ---
 
 ## 📋 Lista de Plugins
@@ -185,6 +197,12 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
   🖥️ MODELO DE ETIQUETA PARA MARCAR MODS COM SELOS DE AMBIENTE:
   [![MODELO][badge-MODELO]][link-generico]
 -->
+
+<!-- ========================================== -->
+<!--               LINKS ESPECIAIS              -->
+<!-- ========================================== -->
+[link-litematica]: https://modrinth.com/mod/litematica
+[link-forgematica]: https://modrinth.com/mod/forgematica
 
 <!-- ========================================== -->
 <!--           ADMINISTRACAO E PROTECAO         -->
