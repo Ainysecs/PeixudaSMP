@@ -53,6 +53,6 @@ body:
       label: "Termos e Condições"
       options:
         - label: "Li e concordo em respeitar as regras do servidor."
-          required: true
+          required: false
         - label: "Estou ciente de que meu acesso será analisado pela equipe antes de ser liberado."
-          required: true
+          required: false
