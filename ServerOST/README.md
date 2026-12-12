@@ -33,7 +33,7 @@ Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSM
 
 > 💡 **Para a Equipe:**
 > *   Vai usar as músicas no servidor? Siga o **[Guia de Uso no Jogo](../Docs/guias/manual_audio_minecraft.md)**.
-> *   Vai adicionar uma música nova ao catálogo? Siga o **[Guia de Contribuição](../Docs/guias/adicionar_musica.md)**.
+> *   Vai adicionar uma música nova ao catálogo? Siga o **[Guia de Contribuição](../Docs/guias/adicionar_musica_catalogo.md)**.
 
 ---
 
