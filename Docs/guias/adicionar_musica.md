@@ -13,7 +13,7 @@ Se a música for de uma nova coleção/obra:
 ## 2. Adicionar a faixa no catálogo da obra
 1. Abra o `README.md` da obra correspondente (ex.: `ServerOST/doors/README.md`).
 2. Adicione a nova linha na tabela contendo: nome do arquivo, nome da música, duração e autor original.
-3. **Importante:** Atualize a contagem total de faixas na coluna **Quantidade** da tabela principal do [`ServerOST`](../ServerOST/README.md).
+3. **Importante:** Atualize a contagem total de faixas na coluna **Quantidade** da tabela principal do [`ServerOST`](../../ServerOST/README.md).
 
 ## 3. Atualizar e commitar
 - Faça o commit e envie o Pull Request.
