@@ -162,13 +162,13 @@ Ao buscar ou atualizar plugins para o servidor, siga esta ordem de prioridade pa
 1. **Modrinth** — *Preferencial: moderno, seguro e fácil de rastrear versões.*
 2. **Hangar (PaperMC)** — *Oficial do Paper, alta confiabilidade.*
 3. **GitHub Releases** — *Direto da fonte; ótimo para hotfixes e builds recentes.*
-4. **SpigotMC** — *Para plugins clássicos/legados que não estão nas plataformas acima.*
-5. **CurseForge** — *Apenas se o autor distribuir exclusivamente por lá.*
-6. **Site Oficial** — *Último caso: plugins pagos ou sistemas proprietários.*
+4. **Site Oficial** — *Plugins pagos ou sistemas proprietários.*
+5. **SpigotMC** — *Para plugins clássicos/legados que não estão nas plataformas acima.*
+6. **CurseForge** — *Apenas se o autor distribuir exclusivamente por lá.*
 
 > ⚠️ **Regra de segurança:** NUNCA baixe `.jar` de fóruns aleatórios, vídeos do YouTube ou links reupados por terceiros.
 
-> ⛔ **ATENÇÃO:** EVITE utilizar o CurseForge e SpigotMC como fontes, o workflow `link-check.yml` não consegue verificar eles.
+> ⛔ **ATENÇÃO:** EVITE utilizar o CurseForge e SpigotMC como fontes, o workflow `link-check.yml` não consegue verificar eles (403 Forbidden).
 
 ### 🔗 Como preencher os links (Sistema de Associação)
 Para manter a tabela bonita e facilitar futuras manutenções, **não colocamos a URL gigante direto na tabela**. Nós usamos um sistema de atalhos (Links de Associação). 
