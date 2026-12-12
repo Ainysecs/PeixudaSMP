@@ -9,4 +9,5 @@ Bem-vindo(a) à central de documentação do projeto. Aqui estão os padrões t�
 
 ## 📖 Guias de Contribuição e Uso
 *Tutoriais práticos de como fazer as coisas.*
-*   *(em breve)*
+*   [📝 Adicionando músicas ao catálogo](./guias/adicionar_musica_catalogo.md)
+*   [⚙️ Estruturando o áudio na Resource Pack](./guias/manual_audio_minecraft.md)
