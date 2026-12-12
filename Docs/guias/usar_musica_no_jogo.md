@@ -371,7 +371,7 @@ Compacte o **conteúdo** da pasta em `.zip` (ou `.mcpack`) e coloque na pasta `p
 | Nome do arquivo não funciona | Maiúsculas, acentos ou espaços | Renomeie tudo para minúsculo, sem acentos |
 | **Jogador Bedrock não ouve a música** | Pack Java não é lido pelo Bedrock via Geyser | Use um pack Bedrock na pasta `packs` do Geyser (seção 3.3) |
 | Pack não baixa / jogador fica com versão antiga | URL não é download direto ou sha1 desatualizado | Teste a URL no navegador; gere o sha1 de novo após alterar o .zip |
-| Pack não baixa em arquivos pesados | Ultrapassou o limite de 250 MB do cliente | Reduza a qualidade no FFmpeg ou divida o pack |
+| Pack não baixa arquivos pesados | Ultrapassou o limite de 250 MB do cliente | Reduza a qualidade no FFmpeg ou divida o pack |
 
 <div align="left">
   <a href="#indice">
