@@ -29,7 +29,6 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 > O PeixudaSMP+ é 100% jogável apenas com o Minecraft padrão. No entanto, se você quiser desbloquear recursos extras (como se comunicar por voz e ter uma visão de renderização muito mais distante), instale estes mods no seu launcher:
 > 
 > * 🎙️ **[Simple Voice Chat][link-svc]** - Chat de voz no jogo.
-> * 💿 **[CustomDiscs SVC][link-customdiscs]** - Discos de música customizados.
 > * 🌄 **[DHSupport][link-dh]** - Suporte ao mod Distant Horizons.
 > * 🌄 **[VoxyServerSide][link-voxy]** - Suporte ao mod Voxy.
 > * 📝 **[Litematica][link-litematica]** - Mod de schematics, auxiliando em construções.
@@ -112,7 +111,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | Plugin | Link | Função / Resumo | Cliente | Status |
 | :--- | :---: | :--- | :---: | :---: |
 | **CustomBiomeColors** | [![Modrinth][badge-modrinth]][link-biome] | Personaliza cores de biomas (água, grama). | - | 🟢 |
-| **CustomDiscs SVC** | [![Modrinth][badge-modrinth]][link-customdiscs] | Discos de música customizados via SVC. | [![Cliente][badge-cliente]][link-generico] | 🟢 |
+| **CustomDiscs SVC** | [![Modrinth][badge-modrinth]][link-customdiscs] | Discos de música customizados via SVC. | - | 🟢 |
 | **ImageFrame** | [![Modrinth][badge-modrinth]][link-imageframe] | Imagens em mapas e molduras. | - | 🟢 |
 | **peyajCustomDisc** | [![Modrinth][badge-modrinth]][link-peyaj] | Discos de música customizados. | - | 🟢 |
 | **SkCord** | [![SpigotMC][badge-spigot]][link-skcord] | Integração do Skript com Discord. | - | 🟢 |
