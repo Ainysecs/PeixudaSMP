@@ -31,26 +31,9 @@ Bem-vindo(a) ao catálogo de trilhas sonoras, ambientes e efeitos do **PeixudaSM
 
 ---
 
-<details>
-<summary><b>📖 Instruções para a Equipe (Clique para expandir)</b></summary>
-<br>
-
-### 🛠️ Como usar estas músicas no Minecraft
-Para que o jogador escute essas faixas, elas precisam estar configuradas em um **Resource Pack** (ou sistema de áudio compatível do servidor).
-
-1. Baixe o arquivo desejado (recomenda-se o formato `.ogg` para o jogo; `.mp3` serve como backup/referência original).
-2. Coloque o arquivo dentro de `assets/minecraft/sounds/` do Resource Pack, respeitando as subpastas.
-3. Configure o `sounds.json` para o cliente reconhecer o evento sonoro.
-4. Se utilizar plugins de áudio (como *OpenAudioMC* ou *NoteBlockAPI*), siga o padrão configurado para o servidor.
-
-### 📝 Como adicionar uma obra ou música nova
-
-1. **Padronize os nomes:** Use letras minúsculas, underline (`_`) e sem acentos para arquivos (ex.: `combate_musica_forte.mp3`), e minúsculas com hífen (`-`) para pastas/arquivos `.md`.
-2. **Crie ou abra o catálogo da obra:** Se for uma obra nova, crie a pasta e o `README.md` correspondente (ex.: `doors/README.md`) e adicione a linha na tabela **Catálogos por Obra** acima (com a **Quantidade** centralizada).
-3. **Adicione a faixa e atualize a contagem:** Insira a linha na tabela da obra com arquivo, nome, duração e autor, e atualize o total de faixas na coluna **Quantidade** do README principal.
-4. **Atualize e faça o commit:** Atualize a data de última atualização no topo do README principal (quando houver mudança relevante) e envie o commit.
-
-</details>
+> 💡 **Para a Equipe:**
+> *   Vai usar as músicas no servidor? Siga o **[Guia de Uso no Jogo](../../Docs/guias/usar_musica_no_jogo.md)**.
+> *   Vai adicionar uma música nova ao catálogo? Siga o **[Guia de Contribuição](../../Docs/guias/adicionar_musica.md)**.
 
 ---
 
