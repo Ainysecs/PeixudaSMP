@@ -2,7 +2,7 @@
 [![Voltar a Pagina Principal](https://img.shields.io/badge/⬅️_Voltar_a_Pagina_Principal-333333?style=for-the-badge)](..)
 
 Este guia é destinado à equipe para atualizar o catálogo do **ServerOST** de forma organizada.
-> ⚠️ **Antes de começar:** Certifique-se de que os arquivos de áudio estão no formato e na nomenclatura correta. Leia as **[Regras Técnicas de Áudio (Specs)](../Docs//specs/ServerOST.md)**.
+> ⚠️ **Antes de começar:** Certifique-se de que os arquivos de áudio estão no formato e na nomenclatura correta. Leia as **[Regras Técnicas de Áudio (Specs)](../specs/ServerOST.md)**.
 
 ## 1. Adicionar a nova obra (se for uma nova pasta)
 Se a música for de uma nova coleção/obra:
