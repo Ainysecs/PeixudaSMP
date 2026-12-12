@@ -1,0 +1,74 @@
+name: Notify Discord
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  notify-legal-asset:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'legal') ||
+      contains(github.event.issue.labels.*.name, 'novo-asset')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notificacao Legal/Asset Novo
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          PAYLOAD=$(jq -n \
+            --arg title "Nova Issue! $ISSUE_TITLE" \
+            --arg url "$ISSUE_URL" \
+            --arg user "$ISSUE_USER" \
+            '{
+              embeds: [{
+                title: $title,
+                url: $url,
+                description: "Uma nova solicitação chegou ao repositório. Clique no título acima para abrir a issue diretamente no GitHub.",
+                color: 3447003,
+                footer: { text: ("Aberta por @" + $user) }
+              }]
+            }')
+
+          curl -s -H "Content-Type: application/json" \
+               -d "$PAYLOAD" \
+               "$WEBHOOK_URL"
+
+  notify-acesso:
+    if: contains(github.event.issue.labels.*.name, 'access')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notificacao Acesso
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_ACCESS_WEBHOOK_URL }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          if [ ${#ISSUE_BODY} -gt 1000 ]; then
+            SHORT_BODY="${ISSUE_BODY:0:1000}..."
+          else
+            SHORT_BODY="$ISSUE_BODY"
+          fi
+
+          PAYLOAD=$(jq -n \
+            --arg title "Nova Issue! $ISSUE_TITLE" \
+            --arg url "$ISSUE_URL" \
+            --arg user "$ISSUE_USER" \
+            --arg body "$SHORT_BODY" \
+            '{
+              embeds: [{
+                title: $title,
+                url: $url,
+                description: $body,
+                color: 15105570,
+                footer: { text: ("Aberta por @" + $user) }
+              }]
+            }')
+
+          curl -s -H "Content-Type: application/json" \
+               -d "$PAYLOAD" \
+               "$WEBHOOK_URL"
