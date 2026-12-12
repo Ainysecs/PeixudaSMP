@@ -42,10 +42,10 @@ body:
     id: como_conheceu
     attributes:
       label: "Como conheceu o servidor?"
-      description: "Opcional, mas ajuda a equipe a entender a origem do acesso."
+      description: "Ajuda a equipe a entender a origem do acesso."
       placeholder: "Ex.: Vi no TikTok, um amigo me indicou, achei no GitHub..."
     validations:
-      required: false
+      required: true
 
   - type: checkboxes
     id: termos
