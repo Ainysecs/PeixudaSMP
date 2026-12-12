@@ -140,54 +140,17 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 ---
 
 <details>
-<summary><b>🛠️ Instruções, Gestão e Regras (Clique para expandir)</b></summary>
-<br>
+<summary><b>💡 Para a Equipe (Clique para expandir)</b></summary>
+<br
 
-### 🛠️ Como funciona a gestão de Plugins
-Diferente dos áudios e packs, os arquivos `.jar` dos plugins **não ficam hospedados diretamente** neste repositório por questões de tamanho e gestão (um pouco de QoL também).
-1. **Referência central:** Este catálogo serve para a equipe saber exatamente o que está rodando no servidor e onde baixar a versão atualizada.
-2. **Configurações (Opcional):** Caso algum plugin tenha arquivos `.yml` ou traduções customizadas importantes para backup, eles ficarão organizados em subpastas com o nome exato do plugin.
-
-### 📝 Como adicionar um novo plugin ao catálogo
-Se você for um membro da administração e instalar um plugin novo no servidor, siga estes passos:
-1. **Escolha a subcategoria** que mais combina com a função principal do plugin.
-2. **Adicione uma nova linha** na tabela correspondente (em ordem alfabética).
-3. **Preencha a coluna "Link"** usando o sistema de associação (veja o guia abaixo).
-4. **Preencha a coluna "Cliente"**: Use o selo [![Cliente][badge-cliente]][link-generico] se o plugin for opcional para client-side, ou `-` se for 100% server-side.
-5. **Defina o status:** Use 🟢 (Ativo), 🟡 (Testando) ou 🔴 (Desativado).
-6. **Faça o commit** das alterações.
-
-### 🔍 Prioridade de Fontes para Plugins
-Ao buscar ou atualizar plugins para o servidor, siga esta ordem de prioridade para garantir a segurança, compatibilidade e facilidade de atualização:
-1. **Modrinth** — *Preferencial: moderno, seguro e fácil de rastrear versões.*
-2. **Hangar (PaperMC)** — *Oficial do Paper, alta confiabilidade.*
-3. **GitHub Releases** — *Direto da fonte; ótimo para hotfixes e builds recentes.*
-4. **Site Oficial** — *Plugins pagos ou sistemas proprietários.*
-5. **SpigotMC** — *Para plugins clássicos/legados que não estão nas plataformas acima.*
-6. **CurseForge** — *Apenas se o autor distribuir exclusivamente por lá.*
-
-> ⚠️ **Regra de segurança:** NUNCA baixe `.jar` de fóruns aleatórios, vídeos do YouTube ou links reupados por terceiros.
-
-> ⛔ **ATENÇÃO:** EVITE utilizar o CurseForge e SpigotMC como fontes, o workflow `link-check.yml` não consegue verificar eles (403 Forbidden).
-
-### 🔗 Como preencher os links (Sistema de Associação)
-Para manter a tabela bonita e facilitar futuras manutenções, **não colocamos a URL gigante direto na tabela**. Nós usamos um sistema de atalhos (Links de Associação). 
-Para colocar o link de um plugin novo ou atualizar um existente:
-1. **Na tabela principal:** Coloque o selo da plataforma onde ele está hospedado, apontando para o nome do link. Exemplo: `[![Modrinth][badge-modrinth]][link-coreprotect]`.
-2. **No final do arquivo:** Role até a seção `DEFINIÇÕES DE SELOS E LINKS` e encontre (ou crie) o nome correspondente (ex: `[link-coreprotect]`).
-3. **Cole a URL:** Adicione a URL real logo após os dois pontos e um espaço. Ficando assim: `[link-coreprotect]: https://www.spigotmc.org/resources/coreprotect.8631/`
-
-> 💡 **Por que fazer assim?** Se o site do plugin mudar de endereço no futuro, você só precisa alterar a URL nessa listinha do final, e a tabela inteira se atualiza sozinha. Se você colar a URL direto na tabela, terá que caçar e alterar um por um.
-> 
-> ⚠️ **OBS.:** O link oficial DEVE sempre direcionar para a página PRINCIPAL (Overview) do plugin, nunca para um arquivo .jar ou aba de versões específicas. Motivo: evitar possíveis quebras de links.
+> * Antes de buscar ou atualizar plugins, leia as **[Regras e Prioridades (Specs)](../Docs/specs/Plugins.md)**.
+> * Vai adicionar um plugin novo na tabela? Siga o **[Guia de Adição de Plugins](../Docs/guias/adicionar_plugin.md)**.
 
 </details>
 
 ---
 
 [![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
-
----
 
 <!-- ========================================== -->
 <!-- DEFINIÇÕES DE SELOS E LINKS (NÃO APAGAR)   -->
