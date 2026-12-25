@@ -1,87 +1,87 @@
-name: "⚖️ Direitos Autorais"
-description: "Solicite a remoção de uma obra de terceiros ou a adição de créditos."
+name: "⚖️ Copyright & Attribution"
+description: "Request removal of a third-party asset or credit updates."
 title: "[Legal]: "
-labels: ["legal", "triagem"]
+labels: ["legal"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Atenção:** Este formulário é exclusivo para **criadores de conteúdo** ou representantes legais solicitando a remoção de assets ou a atualização de créditos.
-        
-        *Não utilize este espaço para sugestões de músicas, bugs ou suporte.*
-        Pedidos falsos ou abusivos serão reportados ao GitHub.
+        **Notice:** This form is exclusively for **content creators** or authorized representatives requesting asset removal or credit/attribution updates.
+
+        *Do not use this form for bugs, feature requests, or mod support.*
+        False or abusive submissions may be reported to GitHub.
 
   - type: dropdown
-    id: tipo_solicitacao
+    id: request_type
     attributes:
-      label: "Tipo de Solicitação"
+      label: "Request Type"
       options:
-        - "Adicionar os devidos créditos"
-        - "Remover a obra do servidor"
-        - "Alterar a forma como a obra está sendo usada"
+        - "Add proper credits"
+        - "Remove the asset from the mod"
+        - "Change how the asset is used"
     validations:
       required: true
 
   - type: input
-    id: nome_solicitante
+    id: requester_name
     attributes:
-      label: "Seu Nome ou Entidade"
-      description: "Nome do autor original ou estúdio que detém os direitos."
-      placeholder: "Ex.: Lumine / MeStudio"
+      label: "Your Name or Entity"
+      description: "Name of the original author or studio holding the rights."
+      placeholder: "e.g., GuyZ3R0 / Studio Name"
     validations:
       required: true
 
   - type: input
-    id: contato
+    id: contact
     attributes:
-      label: "Contato (E-mail ou Discord)"
-      description: "Para onde a administração enviará a resposta."
-      placeholder: "Ex.: artista@email.com ou @usuario"
+      label: "Contact (Email or GitHub/Discord)"
+      description: "Where maintainers should send a reply."
+      placeholder: "e.g., creator@example.com or @username"
     validations:
       required: true
 
   - type: textarea
-    id: obra_original
+    id: original_work
     attributes:
-      label: "Link / Referência da Obra Original"
-      description: "Onde podemos ver a obra original?"
-      placeholder: "Ex.: Link do Spotify, vídeo original no YouTube, página do jogo..."
+      label: "Original Work Link / Reference"
+      description: "Where can we verify the original asset?"
+      placeholder: "e.g., BuiltByBit, Modrinth, CurseForge, or portfolio URL"
     validations:
       required: true
 
   - type: textarea
-    id: localizacao_servidor
+    id: mod_location
     attributes:
-      label: "Localização no Nosso Servidor"
-      description: "Onde a sua obra está sendo usada? Seja o mais específico possível."
-      placeholder: "Ex.: Está no áudio do Boss X, ou na textura do bloco Y do Resource Pack."
+      label: "Location in This Mod"
+      description: "Where is the asset used? Be as specific as possible (file path, texture, or logo)."
+      placeholder: "e.g., Mod logo derived from an icon, or assets/ainychaotic/textures/..."
     validations:
       required: true
 
   - type: textarea
-    id: detalhes_alteracao
+    id: requested_changes
     attributes:
-      label: "Como deseja ser creditado / Alteração desejada (Opcional)"
-      description: "Preencha apenas se escolheu adicionar créditos ou alterar o uso da obra."
-      placeholder: "Ex.: Incluir meu nome e link na descrição do pacote ou ajustar o uso em eventos."
+      label: "Desired Credit / Usage Change (Optional)"
+      description: "Fill this out only if you selected adding credits or changing how the asset is used."
+      placeholder: "e.g., Credit format for CREDITS.md or restrictions on redistribution"
     validations:
       required: false
 
   - type: textarea
-    id: prova_autoria
+    id: proof_of_ownership
     attributes:
-      label: "Prova de Autoria"
-      description: "Descreva brevemente como podemos verificar que você é o criador."
-      placeholder: "Ex.: Conta oficial, marca d'água, contrato."
+      label: "Proof of Ownership"
+      description: "Briefly explain how we can verify you are the creator or authorized agent."
+      placeholder: "e.g., Official profile link, watermarked source, licensing terms"
     validations:
       required: true
 
   - type: checkboxes
-    id: termos_legais
+    id: legal_declaration
     attributes:
-      label: "Declaração Legal"
+      label: "Legal Declaration"
       options:
-        - label: "Declaro, de boa-fé, que sou o autor original ou representante legal desta obra e que as informações enviadas são verdadeiras."
+        - label: "I declare in good faith that I am the original author or authorized legal representative for this work, and that the information provided is accurate."
           required: true
-        - label: "Entendo que a administração do servidor analisará o pedido e poderá solicitar mais informações."
+        - label: "I understand that the maintainers will review this request and may ask for additional verification."
           required: true
