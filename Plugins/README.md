@@ -72,6 +72,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **DoubleDoors** | [![Modrinth][badge-modrinth]][link-doubledoors] | Abre portas duplas simultaneamente. | - | 🟢 |
 | **Elevator** | [![Modrinth][badge-modrinth]][link-elevator] | Elevadores funcionais com blocos. | - | 🟢 |
 | **ExcellentEnchants** | [![Modrinth][badge-modrinth]][link-excellent] | Novos encantamentos customizados. | - | 🟢 |
+| **ElytraSlot** | [![Modrinth][badge-modrinth]][link-elytraslot] | Permite equipar elytra e peitoral simultaneamente. | - | 🟢 |
 | **FakePlayer-CE** | [![Modrinth][badge-modrinth]][link-fakeplayer] | Cria jogadores falsos para ações automatizadas. | - | 🟢 |
 | **FastXPPickup** | [![SpigotMC][badge-spigot]][link-fastxp] | Coleta de XP otimizada e acelerada. | - | 🟢 |
 | **InstaRestock** | [![Modrinth][badge-modrinth]][link-insta] | Reabastece trocas de aldeões. | - | 🟢 |
@@ -234,6 +235,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 [link-doubledoors]: https://modrinth.com/plugin/double-doors-server
 [link-elevator]: https://modrinth.com/plugin/blockelevator
 [link-excellent]: https://modrinth.com/plugin/excellentenchants
+[link-elytraslot]: https://modrinth.com/plugin/elytraslot-plugin
 [link-fakeplayer]: https://modrinth.com/plugin/fakeplayer
 [link-fastxp]: https://www.spigotmc.org/resources/fast-xp-pickup.122969/
 [link-insta]: https://modrinth.com/plugin/instarestock
