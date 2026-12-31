@@ -6,10 +6,7 @@
 -->
 
 ## 📝 Descrição do Pull Request
-<!-- Apague este exemplo abaixo e escreva o que o seu Pull Request faz de forma clara e objetiva. -->
-Ex.: Adiciona o ResourcePack de armaduras customizadas
-
----
+<!-- Ex.: Adiciona o ResourcePack de armaduras customizadas -->
 
 ## 🗂️ Tipo de Contribuição
 <!-- Marque "X" nas caixas abaixo para marcar a opção correspondente. Você pode marcar mais de uma se for o caso. -->
@@ -18,8 +15,6 @@ Ex.: Adiciona o ResourcePack de armaduras customizadas
 - [ ] 🎵 **ServerOST** (Trilhas, efeitos, faixas)
 - [ ] 📚 **Docs** (Documentação, guias, regras)
 - [ ] 🔌 **Plugins** (Atualização do catálogo)
-
----
 
 ## ✅ Checklist de Qualidade
 <!-- *Para garantir que a automação de Release funcione perfeitamente, confirme os itens abaixo:* -->
@@ -30,15 +25,10 @@ Ex.: Adiciona o ResourcePack de armaduras customizadas
 - [ ] **Sem Lixo de Sistema:** Não há arquivos ocultos/temporários no commit (ex: `.DS_Store`, `Thumbs.db`, `desktop.ini`).
 - [ ] **Créditos:** Se utilizei assets de terceiros (texturas, sons, etc.), adicionei os devidos autores no arquivo `CREDITS.md`.
 
----
-
-## 🔗 Issue Relacionada
-<!-- Se este Pull Request resolve uma issue, digite o número dela (ex: #12). Se não houver, apague esta seção inteira. -->
-Ex.: *Este Pull Request resolve um problema ou sugestão já reportada (`Issue #12`)*
-
----
+## 🔗 Issue Relacionada (Opcional)
+<!-- Ex.: *Este Pull Request resolve um problema ou sugestão já reportada (`Issue #12`)* -->
 
 ## 📸 Capturas de Tela / Evidências (Opcional)
-<!-- Você pode arrastar e soltar imagens ou vídeos aqui. Se não aplicável, apague esta seção inteira. -->
-<!-- *Se este PR alterar visuais (ResourcePack) ou áudio (ServerOST), anexe uma foto ou um pequeno vídeo para facilitar a revisão.* -->
-Ex.: imagem.png
+<!-- Você pode arrastar e soltar imagens ou vídeos aqui. Se não aplicável, apague esta seção inteira.
+*Se este PR alterar visuais (ResourcePack) ou áudio (ServerOST), anexe uma foto ou um pequeno vídeo para facilitar a revisão.*
+<!-- Ex.: imagem.png -->
