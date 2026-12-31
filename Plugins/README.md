@@ -168,8 +168,6 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 
 ---
 
-[![Voltar ao Topo](https://img.shields.io/badge/⬆️_Voltar_ao_Topo-333333?style=for-the-badge)](#top)
-
 <!-- ========================================== -->
 <!-- DEFINIÇÕES DE SELOS E LINKS (NÃO APAGAR)   -->
 <!-- ========================================== -->
@@ -178,17 +176,17 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 [link-generico]: ./
 
 <!-- Selos de Ambiente -->
-[badge-servidor]: https://img.shields.io/badge/🌐_Servidor-1f6feb?style=flat-square
-[badge-cliente]: https://img.shields.io/badge/💻_Cliente-b300a7?style=flat-square
-[badge-ambos]: https://img.shields.io/badge/🖥️🌐_Cliente%2FServidor-3f3f3c?style=flat-square
+[badge-servidor]: ../.github/assets/servidor.svg
+[badge-cliente]: ../.github/assets/cliente.svg
+[badge-clientserver]: ../.github/assets/cliente-servidor.svg
 
 <!-- Selos de Plataformas -->
-[badge-modrinth]: https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white
-[badge-spigot]: https://img.shields.io/badge/SpigotMC-EBB773?style=flat-square&logo=spigotmc&logoColor=white
-[badge-hangar]: https://img.shields.io/badge/Hangar-0052CC?style=flat-square&logo=papermc&logoColor=white
-[badge-curse]: https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white
-[badge-github]: https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white
-[badge-site]: https://img.shields.io/badge/🌐_Site_Oficial-0078D7?style=flat-square
+[badge-modrinth]: ../.github/assets/modrinth.svg
+[badge-spigot]: ../.github/assets/spigotmc.svg
+[badge-hangar]: ../.github/assets/hangar.svg
+[badge-curse]: ../.github/assets/curseforge.svg
+[badge-github]: ../.github/assets/github.svg
+[badge-site]: ../.github/assets/officialsite.svg
 
 <!-- 
   ⚠️ COLE AS URLS REAIS AQUI EMBAIXO!
