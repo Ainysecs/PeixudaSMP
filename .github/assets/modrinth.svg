@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="62" viewBox="0 0 256 62" role="img" aria-label="Modrinth">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="31" viewBox="0 0 256 62" role="img" aria-label="Modrinth">
   <defs>
     <clipPath id="mr-clip">
       <rect x="0" y="0" width="256" height="62" rx="12" />
@@ -42,17 +42,15 @@
     <rect x="0" y="0" width="62" height="62" fill="url(#mr-left)" />
     <rect x="0" y="0" width="62" height="62" fill="url(#mr-grid)" />
     <circle cx="31" cy="31" r="24" fill="url(#mr-glow)" />
-    <polygon points="0,0 62,0 27.900000000000002,62 0,62" fill="url(#mr-gloss)" />
+    <polygon points="0,0 62,0 27.9,62 0,62" fill="url(#mr-gloss)" />
     <rect x="62" y="0" width="194" height="62" fill="url(#mr-right)" />
     <rect x="62" y="0" width="194" height="62" fill="url(#mr-wash)" />
     <line x1="62" y1="0" x2="62" y2="62" stroke="url(#mr-div)" stroke-width="1.2" />
     <g transform="translate(17, 17) scale(1.1667)">
-      
       <circle cx="12" cy="12" r="9.2" fill="none" stroke="#062112" stroke-width="2.1" stroke-dasharray="47 11" stroke-linecap="round" transform="rotate(-35 12 12)" />
       <path d="M7.6 15.8V9.2l4.4 3.4 4.4-3.4v6.6" fill="none" stroke="#062112" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-    
     </g>
-    <text x="76" y="24" fill="#3ef089" font-family="system-ui, -apple-system, Segoe UI, Ubuntu, sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">BAIXE NO</text>
+    <text x="76" y="24" fill="#3ef089" font-family="system-ui, -apple-system, Segoe UI, Ubuntu, sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">BAIXAR NO</text>
     <text x="76" y="44" fill="#f0f6fc" font-family="system-ui, -apple-system, Segoe UI, Ubuntu, sans-serif" font-size="16.5" font-weight="700" letter-spacing="-0.2">Modrinth</text>
     <g transform="translate(218, 18)">
       <circle cx="13" cy="13" r="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
