@@ -177,7 +177,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 
 <!-- Selos de Ambiente -->
 [badge-servidor]: ../.github/assets/servidor.svg
-[badge-cliente]: ../.github/assets/cliente.svg
+[badge-cliente]: ../.github/assets/servidor.svg
 [badge-clientserver]: ../.github/assets/cliente-servidor.svg
 
 <!-- Selos de Plataformas -->
