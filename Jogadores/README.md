@@ -3,6 +3,7 @@ Registro manual dos jogadores que passaram pelo servidor — perfis, relações,
 > Quer criar ou atualizar o seu perfil? Veja o guia na [documentação][link-guia-template]!
 
 ## 📋 Lista de Jogadores
+<!-- siga a ordem alfabética -->
 | Jogador | Status | Cargo | Entrada |
 |---|---|---|---|
 | <!-- [`Nome_Jogador`](Nome_Jogador/) --> | <!-- Ativo / Inativo --> | <!-- Membro --> | <!-- DD/MM/AAAA --> |
