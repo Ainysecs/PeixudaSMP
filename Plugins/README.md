@@ -78,6 +78,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 | **InstaRestock** | [![Modrinth][badge-modrinth]][link-insta] | Reabastece trocas de aldeões. | - | 🟢 |
 | **Minecart Trains** | [![Modrinth][badge-modrinth]][link-minecart] | Trens de carrinhos de mina. | - | 🟢 |
 | **MyPet** | [![Modrinth][badge-modrinth]][link-mypet] | Transforma animais em pets. | - | 🔴 |
+| **Player Drops Head** | [![Modrinth][badge-modrinth]][link-playerhead] | Literalmente dropar cabeça de player. | - | 🟢 |
 | **ShapelessPortals** | [![Modrinth][badge-modrinth]][link-shapeless] | Portais do Nether de tamanhos livres. | - | 🟢 |
 | **SimpleTpa** | [![Modrinth][badge-modrinth]][link-simpletpa] | Teleporte entre jogadores. | - | 🟢 |
 | **Sit** | [![Modrinth][badge-modrinth]][link-sit] | Sentar em escadas. | - | 🟢 |
@@ -241,6 +242,7 @@ Bem-vindo(a) ao catálogo de plugins utilizados no **PeixudaSMP+**.
 [link-insta]: https://modrinth.com/plugin/instarestock
 [link-minecart]: https://modrinth.com/plugin/minecart-trains
 [link-mypet]: https://modrinth.com/plugin/mypet
+[link-playerhead]: https://modrinth.com/datapack/player-drops-head
 [link-shapeless]: https://modrinth.com/plugin/shapeless-portals
 [link-simpletpa]: https://modrinth.com/plugin/simple-tpa
 [link-sit]: https://modrinth.com/plugin/stairsit
