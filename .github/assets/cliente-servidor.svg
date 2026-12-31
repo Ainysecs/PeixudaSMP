@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="62" viewBox="0 0 62 62" role="img" aria-label="Cliente e Servidor">
+  <defs>
+    <clipPath id="cs-icon-clip">
+      <rect x="0" y="0" width="62" height="62" rx="12" />
+    </clipPath>
+    <linearGradient id="cs-icon-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <radialGradient id="cs-icon-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cs-icon-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="cs-icon-gloss" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="cs-icon-grid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#ffffff" fill-opacity="0.16" />
+      <rect x="0" y="0" width="8" height="8" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.6" />
+    </pattern>
+  </defs>
+  <g clip-path="url(#cs-icon-clip)">
+    <rect x="0" y="0" width="62" height="62" fill="url(#cs-icon-bg)" />
+    <rect x="0" y="0" width="62" height="62" fill="url(#cs-icon-grid)" />
+    <circle cx="31" cy="31" r="24" fill="url(#cs-icon-glow)" />
+    <polygon points="0,0 62,0 27.9,62 0,62" fill="url(#cs-icon-gloss)" />
+    <g transform="translate(13, 13) scale(1.5)">
+      <path d="M7 9l-4 3 4 3" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M17 9l4 3-4 3" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="4" y1="12" x2="20" y2="12" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" />
+      <circle cx="12" cy="5.5" r="2.2" fill="#e879f9" />
+      <circle cx="12" cy="18.5" r="2.2" fill="#38bdf8" />
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="61" height="61" rx="11.5" fill="none" stroke="url(#cs-icon-rim)" stroke-width="1" />
+</svg>
