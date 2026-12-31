@@ -22,7 +22,7 @@
 ## 📁 Estrutura da pasta
 ```text
 Jogadores/
-├── README.md              # Este índice geral e tutorial
+├── README.md              # Vitrine geral
 ├── template-jogador/      # Modelo base (não edite diretamente no repositório)
 └── Nome_Jogador/          # Pasta renomeada exatamente para o nick no Minecraft
     ├── README.md
