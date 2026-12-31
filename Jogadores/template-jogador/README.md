@@ -31,20 +31,20 @@
 <!-- Estilo de jogo, personalidade ou o que achar relevante. Respeite a primeira pessoa. -->
 
 ## Rede de relacionamento
-<!-- Copie a linha abaixo para adicionar mais. O link em "Jogador" deve apontar para a pasta dele. -->
+<!-- Copie a linha "| [`AgentA`](../AgentA/)..." e cole em baixo para adicionar mais. O link em "Jogador" deve apontar para a pasta dele. -->
 | Jogador | Relação | Contexto / Observações |
 |---|---|---|
 | [`AgentA`](../AgentA/) | Aliado / Parceiro | Base compartilhada, farms e projetos juntos |
 
 <!-- Caso queira destacar apenas seu "clã", use o template <img...> abaixo para mostrar seu grupo -->
-<!-- <img src="imagens/prints/25-12-2026_warmplace-template.jpg" width="320" alt="Descrição do print"> -->
+<!-- <img src="imagens/prints/grupo.jpg" width="320" alt="Descrição do print"> -->
 
 ## Projetos e Construções (destaques)
 <!-- EXEMPLO ABAIXO
 - **Farms:** Farm de ferro — *Concluído*
-  * X = 0, Y = 0, Z = 0
+  - X = 0, Y = 0, Z = 0
 - **Construções:** Armazém — *Em andamento*
-  * X = 0, Y = 0, Z = 0
+  - X = 0, Y = 0, Z = 0
 -->
 
 ## Prints (destaques)
@@ -70,23 +70,12 @@
   </a>
 </div>
 
-## Nota
-* Caso você seja um jogador e queira atualizar suas informações, basta mandar um [pull request][link-pull] (ou o template pronto em .zip via discord).
-* Remova o tópico "Nota" e preencha corretamente os campos. Deixe limpo.
-* Remova os campos que não há como preencher (ex.: não existe/não sabe).
-* Deixe o `skin-render.png` sem fundo. Use o [CraftY][link-crafty] para isso.
-  * Export > "Picture | PNG" Selecionados
-  * "Made with crafty.gg" Desligado
-* Alinhe a skin utilizada no render com a skin utilizada no jogo pela última vez.
-
 <!-- NÃO APAGUE ISSO! - Links grandes devem ser mexidos aqui -->
 <!-- === INFO === -->
 [link-namemc]: https://namemc.com/profile/nome-exemplo
-[link-crafty]: https://crafty.gg/studio
 [link-skin]: imagens/skin-marcante.png
 
 <!-- === GITHUB === -->
-[link-pull]: https://github.com/Ainysecs/PeixudaSMP/pulls
 [link-cronicas]: cronicas.md
 [link-conquistas]: conquistas.md
 [link-prints]: imagens/prints/
