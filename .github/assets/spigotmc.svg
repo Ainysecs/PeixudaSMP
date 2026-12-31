@@ -52,7 +52,7 @@
       <path d="M10 10V6m-2 0h4" fill="none" stroke="#431407" stroke-width="2" stroke-linecap="round" />
       <circle cx="19" cy="17" r="1.4" fill="#431407" />
     </g>
-    <text x="76" y="24" fill="#fbbf24" font-family="system-ui, -apple-system, Segoe UI, Ubuntu, sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">DOWNLOAD ON</text>
+    <text x="76" y="24" fill="#fbbf24" font-family="system-ui, -apple-system, Segoe UI, Ubuntu, sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">BAIXAR NO</text>
     <text x="76" y="44" fill="#f0f6fc" font-family="system-ui, -apple-system, Segoe UI, Ubuntu, sans-serif" font-size="16.5" font-weight="700" letter-spacing="-0.2">SpigotMC</text>
     <g transform="translate(218, 18)">
       <circle cx="13" cy="13" r="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
