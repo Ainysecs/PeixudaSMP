@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="31" viewBox="0 0 256 62" role="img" aria-label="Modrinth">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="62" viewBox="0 0 256 62" role="img" aria-label="Modrinth">
   <defs>
     <clipPath id="mr-clip">
-      <rect x="0" y="0" width="128" height="31" rx="12" />
+      <rect x="0" y="0" width="256" height="62" rx="12" />
     </clipPath>
     <linearGradient id="mr-left" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#2fed7e" />
