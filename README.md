@@ -14,6 +14,7 @@ Repositório central de recursos, catálogos e documentação do **PeixudaSMP+**
 | :--- | :--- | :---: |
 | **[`DataPack`](./DataPack)** | Receitas customizadas, loot tables e funções do mundo. | `🔴 Vazio` |
 | **[`Docs`](./Docs)** | Padrões de pacotes, regras, acesso e referências do projeto. | `🟢 Ativo` |
+| **[`Jogadores`](./Jogadores)** | Perfil dos players que já passaram por aqui | `🟡 Planejado` |
 | **[`Plugins`](./Plugins)** | Lista de plugins, funções, status e links para download. | `🟢 Ativo` |
 | **[`ResourcePack`](./ResourcePack)** | Texturas, modelos 3D, fontes e UI (pode incluir itens do `ServerOST`). | `🔴 Vazio` |
 | **[`ServerOST`](./ServerOST)** | Trilhas, efeitos e faixas usadas por aqui. | `🟢 Ativo` |
@@ -62,9 +63,7 @@ Além disso, veja quem fez as trilhas, sons e ferramentas usadas no servidor em 
 
 [badge-releases]: https://img.shields.io/badge/-%F0%9F%93%A6_Baixar_Releases-CD001A?style=for-the-badge
 [link-releases]: https://github.com/Ainysecs/PeixudaSMP/releases
-
 [badge-issue]: https://img.shields.io/badge/-%F0%9F%93%A9_Criar_um_Issue-1f6feb?style=for-the-badge
 [link-issue]: https://github.com/Ainysecs/PeixudaSMP/issues
-
 [badge-pullreq]: https://img.shields.io/badge/-%F0%9F%94%80_Fazer_um_Pull_Request-8250df?style=for-the-badge
 [link-pullreq]: https://github.com/Ainysecs/PeixudaSMP/pulls
