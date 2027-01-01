@@ -35,7 +35,7 @@ Jogadores/
 ```
 
 ## ⚠️ Nota
-Como "último login" é uma variável do tipo "volátil", ela só deve ser preenchida SE o jogador em questão está com o status "Lost Media" (sumido) em seu perfil. Sendo assim, ao invés de colocar uma data, simplesmente deixe vazio (literalmente).
+Como "último login" é uma variável do tipo "volátil", ela só deve ser preenchida SE o jogador em questão está com o status "Lost Media" (sumido) em seu perfil. Sendo assim, ao invés de colocar uma data, simplesmente deixe em branco.
 
 <!-- NÃO APAGUE ISSO! Links são gerenciados aqui -->
 [link-releases]: https://github.com/Ainysecs/PeixudaSMP/releases
