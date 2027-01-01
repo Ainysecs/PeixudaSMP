@@ -34,6 +34,9 @@ Jogadores/
         └── prints/
 ```
 
+## ⚠️ Nota
+Como "último login" é uma variável do tipo "volátil", ela só deve ser preenchida SE o jogador em questão está com o status "Lost Media" (sumido) em seu perfil.
+
 <!-- NÃO APAGUE ISSO! Links são gerenciados aqui -->
 [link-releases]: https://github.com/Ainysecs/PeixudaSMP/releases
 [link-template]: https://github.com/Ainysecs/PeixudaSMP/tree/main/Jogadores/template-jogador
