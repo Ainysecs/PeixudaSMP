@@ -28,6 +28,8 @@ jobs:
             --retry-wait-time 10
             --exclude 'https?://([a-z0-9-]+\.)*spigotmc\.org(/.*)?'
             --exclude 'https?://([a-z0-9-]+\.)*curseforge\.com(/.*)?'
+            --exclude 'https?://([a-z0-9-]+\.)*crafty\.gg(/.*)?'
+            --exclude 'https?://([a-z0-9-]+\.)*namemc\.com(/.*)?'
             './**/*.md'
           fail: true
 
